@@ -1,0 +1,10 @@
+{
+  "model": "BAAI/bge-m3",
+  "embedding_dimension": 1024,
+  "dtype": "float16",
+  "max_length": 2048,
+  "batch_size": 16,
+  "total_chunks": 1605,
+  "normalization": true,
+  "embedding_type": "dense"
+}

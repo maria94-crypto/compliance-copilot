@@ -1,0 +1,75 @@
+[
+  {
+    "document_id": "TN_2004_63_FR",
+    "country": "TN",
+    "law": "Loi organique 2004-63",
+    "language": "fr",
+    "filename": "loi_2004_63_fr.pdf",
+    "source": "JORT / Portail gouvernemental",
+    "publication_date": "2004-07-27",
+    "jort_date": "2004-07-30",
+    "status": "original"
+  },
+  {
+    "document_id": "EU_GDPR_FR",
+    "country": "EU",
+    "law": "GDPR",
+    "language": "fr",
+    "filename": "gdpr_fr.pdf",
+    "source": "EUR-Lex",
+    "publication_date": "2016-04-27",
+    "status": "official_text"
+  },
+  {
+    "document_id": "EU_GDPR_EN",
+    "country": "EU",
+    "law": "GDPR",
+    "language": "en",
+    "filename": "gdpr_en.pdf",
+    "source": "EUR-Lex",
+    "publication_date": "2016-04-27",
+    "status": "official_text"
+  },
+  {
+    "document_id": "EU_AI_ACT_FR",
+    "country": "EU",
+    "law": "AI_ACT",
+    "language": "fr",
+    "filename": "ai_act_fr_original.pdf",
+    "source": "EUR-Lex",
+    "publication_date": "2024-06-13",
+    "status": "original"
+  },
+  {
+    "document_id": "EU_AI_ACT_FR_CURRENT",
+    "country": "EU",
+    "law": "AI_ACT",
+    "language": "fr",
+    "filename": "ai_act_fr_consolidated.pdf",
+    "source": "EUR-Lex",
+    "publication_date": "2024-06-13",
+    "consolidated_date": "2026-07-27",
+    "status": "consolidated"
+  },
+ {
+    "document_id": "EU_AI_ACT_EN",
+    "country": "EU",
+    "law": "AI_ACT",
+    "language": "en",
+    "filename": "ai_act_en_original.pdf",
+    "source": "EUR-Lex",
+    "publication_date": "2024-06-13",
+    "status": "original"
+  },
+  {
+    "document_id": "EU_AI_ACT_EN_CURRENT",
+    "country": "EU",
+    "law": "AI_ACT",
+    "language": "en",
+    "filename": "ai_act_en_consolidated.pdf",
+    "source": "EUR-Lex",
+    "publication_date": "2024-06-13",
+    "consolidated_date": "2026-07-27",
+    "status": "consolidated"
+  }
+]

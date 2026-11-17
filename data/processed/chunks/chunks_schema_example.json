@@ -1,0 +1,20 @@
+{
+    "chunk_id": "EU_AI_ACT_FR_ARTICLE_1_CHUNK_001",
+    "document_id": "EU_AI_ACT_FR",
+    "metadata": {
+        "country": "EU",
+        "law": "AI_ACT",
+        "language": "fr",
+        "document_status": "original",
+        "source": "EUR-Lex",
+        "publication_date": "2024-06-13",
+        "content_type": "article",
+        "article_number": "premier",
+        "article_title": "Objet",
+        "annex_number": null,
+        "section": null,
+        "start_page": 44,
+        "end_page": 45
+    },
+    "text": "Exemple de texte juridique du chunk."
+}

@@ -1,0 +1,49 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs and temporary files
+*.log
+tmp/
+temp/
+
+# Model caches
+.cache/
+huggingface_cache/
+# Backup files
+*.bak
+data/processed/articles_backup/
+
+# Temporary verification files
+data/processed/page_124_verification.png
+data/processed/loi_2004_63_ocr_fixed.txt
+
+# Generated temporary files
+*.tmp
