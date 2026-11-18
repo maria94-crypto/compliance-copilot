@@ -1,4 +1,4 @@
-cffi==2.1.1
+﻿cffi==2.1.1
 charset-normalizer==3.5.2
 cryptography==50.0.2
 flatbuffers==25.12.19
@@ -22,3 +22,14 @@ python-dotenv==1.2.4
 PyYAML==6.0.3
 tabulate==0.10.0
 tzdata==2026.6
+
+# Retrieval - Dense + Hybrid Search
+qdrant-client==1.20.0
+FlagEmbedding==1.4.2
+rank-bm25==0.2.2
+
+# NLP / Embeddings / Reranking
+torch==2.15.0
+transformers==5.22.2
+sentence-transformers==6.3.0
+

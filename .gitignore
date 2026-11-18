@@ -47,3 +47,7 @@ data/processed/loi_2004_63_ocr_fixed.txt
 
 # Generated temporary files
 *.tmp
+
+# Local Qdrant storage
+.qdrant/
+qdrant_storage/

@@ -1,5 +1,5 @@
-
-from src.retrieval.search_engine import LegalSearchEngine
+﻿
+from src.retrieval.search_engine import QdrantLegalSearchEngine
 
 TEST_QUESTIONS = [
     ("TEST 1 - Loi tunisienne FR",
@@ -21,7 +21,7 @@ TEST_QUESTIONS = [
 
 def main():
 
-    engine = LegalSearchEngine()
+    engine = QdrantLegalSearchEngine()
 
     for name, question in TEST_QUESTIONS:
 
@@ -45,3 +45,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+

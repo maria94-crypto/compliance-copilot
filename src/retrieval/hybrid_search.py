@@ -1,4 +1,4 @@
-
+﻿
 import json
 import re
 import unicodedata
@@ -7,8 +7,7 @@ from pathlib import Path
 from rank_bm25 import BM25Okapi
 from FlagEmbedding import FlagReranker
 
-from src.retrieval.search_engine import LegalSearchEngine
-
+from src.retrieval.search_engine import QdrantLegalSearchEngine
 
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
 MAPPING_PATH = PROJECT_ROOT / "data" / "vector_store" / "legal_chunks_mapping.json"
@@ -43,8 +42,7 @@ class HybridSearchEngine:
         print("Initialisation de la recherche hybride...")
 
         # Moteur dense existant
-        self.dense_engine = LegalSearchEngine()
-
+        self.dense_engine = QdrantLegalSearchEngine()
         # Chargement des chunks pour BM25
         with open(MAPPING_PATH, "r", encoding="utf-8") as file:
             self.chunks = json.load(file)
@@ -317,3 +315,4 @@ class HybridSearchEngine:
 
         # 6. Sélection des meilleurs résultats
         return final_results[:top_k]
+

@@ -1,5 +1,5 @@
-
-from src.retrieval.search_engine import LegalSearchEngine
+﻿
+from src.retrieval.search_engine import QdrantLegalSearchEngine
 
 
 def display_results(title, results):
@@ -27,7 +27,7 @@ def display_results(title, results):
 
 def main():
 
-    engine = LegalSearchEngine()
+    engine = QdrantLegalSearchEngine()
 
     # Test 1 : Loi tunisienne uniquement
     results = engine.search(
@@ -75,3 +75,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+

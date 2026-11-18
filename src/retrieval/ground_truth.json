@@ -1,0 +1,107 @@
+
+{
+  "description": "Jeu de référence initial pour l'évaluation du moteur RAG Compliance Copilot.",
+  "metric_unit": "document_id + article_number_normalized",
+  "questions": [
+    {
+      "id": "TN01",
+      "question": "Quelles sont les formalités préalables exigées en Tunisie avant de commencer un traitement de données personnelles ?",
+      "document_ids": ["TN_2004_63_FR"],
+      "expected_articles": ["TN_2004_63_FR:7"]
+    },
+    {
+      "id": "TN02",
+      "question": "Quels principes doivent être respectés lors de la collecte et du traitement des données personnelles en Tunisie ?",
+      "document_ids": ["TN_2004_63_FR"],
+      "expected_articles": [
+        "TN_2004_63_FR:9",
+        "TN_2004_63_FR:10",
+        "TN_2004_63_FR:11"
+      ]
+    },
+    {
+      "id": "TN03",
+      "question": "Quelles sont les obligations du responsable du traitement lorsqu'il fait appel à un sous-traitant ?",
+      "document_ids": ["TN_2004_63_FR"],
+      "expected_articles": ["TN_2004_63_FR:20"]
+    },
+    {
+      "id": "TN04",
+      "question": "Quels droits une personne possède-t-elle pour accéder à ses données personnelles et demander leur rectification ?",
+      "document_ids": ["TN_2004_63_FR"],
+      "expected_articles": [
+        "TN_2004_63_FR:32",
+        "TN_2004_63_FR:40"
+      ]
+    },
+    {
+      "id": "TN05",
+      "question": "Quelles conditions encadrent le transfert de données personnelles vers un pays étranger en Tunisie ?",
+      "document_ids": ["TN_2004_63_FR"],
+      "expected_articles": [
+        "TN_2004_63_FR:51",
+        "TN_2004_63_FR:52"
+      ]
+    },
+    {
+      "id": "GDPR01",
+      "question": "Quels sont les principes fondamentaux applicables au traitement des données personnelles selon le RGPD ?",
+      "document_ids": ["EU_GDPR_FR"],
+      "expected_articles": ["EU_GDPR_FR:5"]
+    },
+    {
+      "id": "GDPR02",
+      "question": "Sur quelles bases juridiques un traitement de données personnelles peut-il être considéré comme licite ?",
+      "document_ids": ["EU_GDPR_FR"],
+      "expected_articles": ["EU_GDPR_FR:6"]
+    },
+    {
+      "id": "GDPR03",
+      "question": "Quelles règles s'appliquent au traitement des données de santé selon le RGPD ?",
+      "document_ids": ["EU_GDPR_FR"],
+      "expected_articles": ["EU_GDPR_FR:9"]
+    },
+    {
+      "id": "GDPR04",
+      "question": "Quelles mesures de sécurité techniques et organisationnelles le responsable du traitement doit-il mettre en place ?",
+      "document_ids": ["EU_GDPR_FR"],
+      "expected_articles": ["EU_GDPR_FR:32"]
+    },
+    {
+      "id": "GDPR05",
+      "question": "Dans quel délai une violation de données personnelles doit-elle être notifiée à l'autorité de contrôle ?",
+      "document_ids": ["EU_GDPR_FR"],
+      "expected_articles": ["EU_GDPR_FR:33"]
+    },
+    {
+      "id": "AI01",
+      "question": "Quelles obligations encadrent la gestion des risques des systèmes d'intelligence artificielle à haut risque ?",
+      "document_ids": ["EU_AI_ACT_FR_CURRENT"],
+      "expected_articles": ["EU_AI_ACT_FR_CURRENT:9"]
+    },
+    {
+      "id": "AI02",
+      "question": "Quelles exigences de qualité et de gouvernance s'appliquent aux données utilisées pour entraîner les systèmes d'IA à haut risque ?",
+      "document_ids": ["EU_AI_ACT_FR_CURRENT"],
+      "expected_articles": ["EU_AI_ACT_FR_CURRENT:10"]
+    },
+    {
+      "id": "AI03",
+      "question": "Quelles obligations les fournisseurs de systèmes d'IA à haut risque doivent-ils respecter ?",
+      "document_ids": ["EU_AI_ACT_FR_CURRENT"],
+      "expected_articles": ["EU_AI_ACT_FR_CURRENT:16"]
+    },
+    {
+      "id": "AI04",
+      "question": "Quelles obligations incombent aux déployeurs de systèmes d'IA à haut risque concernant leur utilisation et le contrôle humain ?",
+      "document_ids": ["EU_AI_ACT_FR_CURRENT"],
+      "expected_articles": ["EU_AI_ACT_FR_CURRENT:26"]
+    },
+    {
+      "id": "AI05",
+      "question": "Quelles informations doivent être communiquées aux personnes qui interagissent directement avec certains systèmes d'intelligence artificielle ?",
+      "document_ids": ["EU_AI_ACT_FR_CURRENT"],
+      "expected_articles": ["EU_AI_ACT_FR_CURRENT:50"]
+    }
+  ]
+}
