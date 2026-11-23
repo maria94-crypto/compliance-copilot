@@ -51,3 +51,5 @@ data/processed/loi_2004_63_ocr_fixed.txt
 # Local Qdrant storage
 .qdrant/
 qdrant_storage/
+# Temporary project audit
+project_structure.txt
