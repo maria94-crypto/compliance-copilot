@@ -1,0 +1,2 @@
+﻿query_id,source,article_number,language,detected_question_language,detected_answer_language,qrels_count,source_match,article_match,passage_match,issues,question,answer
+Q056,EU_GDPR_FR,5,ar,ar,ar,1,True,True,True,,ما هو المبدأ الذي يحدد أن معالجة البيانات الشخصية يجب أن تكون بطريقة تضمن أمانًا مناسبًا بما في ذلك الحماية من المعالجة غير المصرح بها أو غير القانونية؟,يجب معالجة البيانات بطريقة تضمن أمانًا مناسبًا، بما في ذلك الحماية من المعالجة غير المصرح بها أو غير القانونية.

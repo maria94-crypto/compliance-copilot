@@ -1,0 +1,2121 @@
+{
+  "configuration": {
+    "questions": 26,
+    "qrels_file": "qrels_expanded_fr_en.json",
+    "candidate_k": 30,
+    "rrf_k": 60,
+    "reranker": false,
+    "top_k_values": [
+      5,
+      10
+    ]
+  },
+  "summary": {
+    "dense": {
+      "Recall@5": 0.8827,
+      "MRR@5": 0.8077,
+      "Recall@10": 0.9212,
+      "MRR@10": 0.8141
+    },
+    "bm25": {
+      "Recall@5": 0.5077,
+      "MRR@5": 0.3654,
+      "Recall@10": 0.5846,
+      "MRR@10": 0.3773
+    },
+    "hybrid": {
+      "Recall@5": 0.8442,
+      "MRR@5": 0.6083,
+      "Recall@10": 0.9212,
+      "MRR@10": 0.6212
+    },
+    "adaptive": {
+      "Recall@5": 0.5654,
+      "MRR@5": 0.4551,
+      "Recall@10": 0.6808,
+      "MRR@10": 0.4734
+    }
+  },
+  "details": [
+    {
+      "query_id": "Q001",
+      "language": "fr",
+      "strategy": "dense",
+      "top_k": 5,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q001",
+      "language": "fr",
+      "strategy": "dense",
+      "top_k": 10,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q001",
+      "language": "fr",
+      "strategy": "bm25",
+      "top_k": 5,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q001",
+      "language": "fr",
+      "strategy": "bm25",
+      "top_k": 10,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q001",
+      "language": "fr",
+      "strategy": "hybrid",
+      "top_k": 5,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q001",
+      "language": "fr",
+      "strategy": "hybrid",
+      "top_k": 10,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q001",
+      "language": "fr",
+      "strategy": "adaptive",
+      "top_k": 5,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q001",
+      "language": "fr",
+      "strategy": "adaptive",
+      "top_k": 10,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q003",
+      "language": "fr",
+      "strategy": "dense",
+      "top_k": 5,
+      "recall": 0.0,
+      "mrr": 0.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 0
+    },
+    {
+      "query_id": "Q003",
+      "language": "fr",
+      "strategy": "dense",
+      "top_k": 10,
+      "recall": 1.0,
+      "mrr": 0.16666666666666666,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q003",
+      "language": "fr",
+      "strategy": "bm25",
+      "top_k": 5,
+      "recall": 0.0,
+      "mrr": 0.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 0
+    },
+    {
+      "query_id": "Q003",
+      "language": "fr",
+      "strategy": "bm25",
+      "top_k": 10,
+      "recall": 0.0,
+      "mrr": 0.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 0
+    },
+    {
+      "query_id": "Q003",
+      "language": "fr",
+      "strategy": "hybrid",
+      "top_k": 5,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q003",
+      "language": "fr",
+      "strategy": "hybrid",
+      "top_k": 10,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q003",
+      "language": "fr",
+      "strategy": "adaptive",
+      "top_k": 5,
+      "recall": 0.0,
+      "mrr": 0.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 0
+    },
+    {
+      "query_id": "Q003",
+      "language": "fr",
+      "strategy": "adaptive",
+      "top_k": 10,
+      "recall": 1.0,
+      "mrr": 0.16666666666666666,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q005",
+      "language": "en",
+      "strategy": "dense",
+      "top_k": 5,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q005",
+      "language": "en",
+      "strategy": "dense",
+      "top_k": 10,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q005",
+      "language": "en",
+      "strategy": "bm25",
+      "top_k": 5,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q005",
+      "language": "en",
+      "strategy": "bm25",
+      "top_k": 10,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q005",
+      "language": "en",
+      "strategy": "hybrid",
+      "top_k": 5,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q005",
+      "language": "en",
+      "strategy": "hybrid",
+      "top_k": 10,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q005",
+      "language": "en",
+      "strategy": "adaptive",
+      "top_k": 5,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q005",
+      "language": "en",
+      "strategy": "adaptive",
+      "top_k": 10,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q007",
+      "language": "en",
+      "strategy": "dense",
+      "top_k": 5,
+      "recall": 1.0,
+      "mrr": 0.5,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q007",
+      "language": "en",
+      "strategy": "dense",
+      "top_k": 10,
+      "recall": 1.0,
+      "mrr": 0.5,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q007",
+      "language": "en",
+      "strategy": "bm25",
+      "top_k": 5,
+      "recall": 0.0,
+      "mrr": 0.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 0
+    },
+    {
+      "query_id": "Q007",
+      "language": "en",
+      "strategy": "bm25",
+      "top_k": 10,
+      "recall": 0.0,
+      "mrr": 0.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 0
+    },
+    {
+      "query_id": "Q007",
+      "language": "en",
+      "strategy": "hybrid",
+      "top_k": 5,
+      "recall": 1.0,
+      "mrr": 0.25,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q007",
+      "language": "en",
+      "strategy": "hybrid",
+      "top_k": 10,
+      "recall": 1.0,
+      "mrr": 0.25,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q007",
+      "language": "en",
+      "strategy": "adaptive",
+      "top_k": 5,
+      "recall": 0.0,
+      "mrr": 0.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 0
+    },
+    {
+      "query_id": "Q007",
+      "language": "en",
+      "strategy": "adaptive",
+      "top_k": 10,
+      "recall": 0.0,
+      "mrr": 0.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 0
+    },
+    {
+      "query_id": "Q009",
+      "language": "fr",
+      "strategy": "dense",
+      "top_k": 5,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q009",
+      "language": "fr",
+      "strategy": "dense",
+      "top_k": 10,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q009",
+      "language": "fr",
+      "strategy": "bm25",
+      "top_k": 5,
+      "recall": 1.0,
+      "mrr": 0.5,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q009",
+      "language": "fr",
+      "strategy": "bm25",
+      "top_k": 10,
+      "recall": 1.0,
+      "mrr": 0.5,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q009",
+      "language": "fr",
+      "strategy": "hybrid",
+      "top_k": 5,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q009",
+      "language": "fr",
+      "strategy": "hybrid",
+      "top_k": 10,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q009",
+      "language": "fr",
+      "strategy": "adaptive",
+      "top_k": 5,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q009",
+      "language": "fr",
+      "strategy": "adaptive",
+      "top_k": 10,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q011",
+      "language": "en",
+      "strategy": "dense",
+      "top_k": 5,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q011",
+      "language": "en",
+      "strategy": "dense",
+      "top_k": 10,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q011",
+      "language": "en",
+      "strategy": "bm25",
+      "top_k": 5,
+      "recall": 0.0,
+      "mrr": 0.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 0
+    },
+    {
+      "query_id": "Q011",
+      "language": "en",
+      "strategy": "bm25",
+      "top_k": 10,
+      "recall": 0.0,
+      "mrr": 0.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 0
+    },
+    {
+      "query_id": "Q011",
+      "language": "en",
+      "strategy": "hybrid",
+      "top_k": 5,
+      "recall": 1.0,
+      "mrr": 0.3333333333333333,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q011",
+      "language": "en",
+      "strategy": "hybrid",
+      "top_k": 10,
+      "recall": 1.0,
+      "mrr": 0.3333333333333333,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q011",
+      "language": "en",
+      "strategy": "adaptive",
+      "top_k": 5,
+      "recall": 0.0,
+      "mrr": 0.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 0
+    },
+    {
+      "query_id": "Q011",
+      "language": "en",
+      "strategy": "adaptive",
+      "top_k": 10,
+      "recall": 0.0,
+      "mrr": 0.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 0
+    },
+    {
+      "query_id": "Q013",
+      "language": "fr",
+      "strategy": "dense",
+      "top_k": 5,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q013",
+      "language": "fr",
+      "strategy": "dense",
+      "top_k": 10,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q013",
+      "language": "fr",
+      "strategy": "bm25",
+      "top_k": 5,
+      "recall": 0.0,
+      "mrr": 0.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 0
+    },
+    {
+      "query_id": "Q013",
+      "language": "fr",
+      "strategy": "bm25",
+      "top_k": 10,
+      "recall": 0.0,
+      "mrr": 0.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 0
+    },
+    {
+      "query_id": "Q013",
+      "language": "fr",
+      "strategy": "hybrid",
+      "top_k": 5,
+      "recall": 0.0,
+      "mrr": 0.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 0
+    },
+    {
+      "query_id": "Q013",
+      "language": "fr",
+      "strategy": "hybrid",
+      "top_k": 10,
+      "recall": 1.0,
+      "mrr": 0.16666666666666666,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q013",
+      "language": "fr",
+      "strategy": "adaptive",
+      "top_k": 5,
+      "recall": 0.0,
+      "mrr": 0.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 0
+    },
+    {
+      "query_id": "Q013",
+      "language": "fr",
+      "strategy": "adaptive",
+      "top_k": 10,
+      "recall": 0.0,
+      "mrr": 0.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 0
+    },
+    {
+      "query_id": "Q015",
+      "language": "fr",
+      "strategy": "dense",
+      "top_k": 5,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q015",
+      "language": "fr",
+      "strategy": "dense",
+      "top_k": 10,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q015",
+      "language": "fr",
+      "strategy": "bm25",
+      "top_k": 5,
+      "recall": 1.0,
+      "mrr": 0.5,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q015",
+      "language": "fr",
+      "strategy": "bm25",
+      "top_k": 10,
+      "recall": 1.0,
+      "mrr": 0.5,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q015",
+      "language": "fr",
+      "strategy": "hybrid",
+      "top_k": 5,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q015",
+      "language": "fr",
+      "strategy": "hybrid",
+      "top_k": 10,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q015",
+      "language": "fr",
+      "strategy": "adaptive",
+      "top_k": 5,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q015",
+      "language": "fr",
+      "strategy": "adaptive",
+      "top_k": 10,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q017",
+      "language": "en",
+      "strategy": "dense",
+      "top_k": 5,
+      "recall": 1.0,
+      "mrr": 0.5,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q017",
+      "language": "en",
+      "strategy": "dense",
+      "top_k": 10,
+      "recall": 1.0,
+      "mrr": 0.5,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q017",
+      "language": "en",
+      "strategy": "bm25",
+      "top_k": 5,
+      "recall": 0.0,
+      "mrr": 0.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 0
+    },
+    {
+      "query_id": "Q017",
+      "language": "en",
+      "strategy": "bm25",
+      "top_k": 10,
+      "recall": 1.0,
+      "mrr": 0.14285714285714285,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q017",
+      "language": "en",
+      "strategy": "hybrid",
+      "top_k": 5,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q017",
+      "language": "en",
+      "strategy": "hybrid",
+      "top_k": 10,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q017",
+      "language": "en",
+      "strategy": "adaptive",
+      "top_k": 5,
+      "recall": 0.0,
+      "mrr": 0.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 0
+    },
+    {
+      "query_id": "Q017",
+      "language": "en",
+      "strategy": "adaptive",
+      "top_k": 10,
+      "recall": 1.0,
+      "mrr": 0.14285714285714285,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q019",
+      "language": "fr",
+      "strategy": "dense",
+      "top_k": 5,
+      "recall": 1.0,
+      "mrr": 0.5,
+      "relevant_chunks": 2,
+      "retrieved_relevant": 2
+    },
+    {
+      "query_id": "Q019",
+      "language": "fr",
+      "strategy": "dense",
+      "top_k": 10,
+      "recall": 1.0,
+      "mrr": 0.5,
+      "relevant_chunks": 2,
+      "retrieved_relevant": 2
+    },
+    {
+      "query_id": "Q019",
+      "language": "fr",
+      "strategy": "bm25",
+      "top_k": 5,
+      "recall": 1.0,
+      "mrr": 0.5,
+      "relevant_chunks": 2,
+      "retrieved_relevant": 2
+    },
+    {
+      "query_id": "Q019",
+      "language": "fr",
+      "strategy": "bm25",
+      "top_k": 10,
+      "recall": 1.0,
+      "mrr": 0.5,
+      "relevant_chunks": 2,
+      "retrieved_relevant": 2
+    },
+    {
+      "query_id": "Q019",
+      "language": "fr",
+      "strategy": "hybrid",
+      "top_k": 5,
+      "recall": 1.0,
+      "mrr": 0.3333333333333333,
+      "relevant_chunks": 2,
+      "retrieved_relevant": 2
+    },
+    {
+      "query_id": "Q019",
+      "language": "fr",
+      "strategy": "hybrid",
+      "top_k": 10,
+      "recall": 1.0,
+      "mrr": 0.3333333333333333,
+      "relevant_chunks": 2,
+      "retrieved_relevant": 2
+    },
+    {
+      "query_id": "Q019",
+      "language": "fr",
+      "strategy": "adaptive",
+      "top_k": 5,
+      "recall": 1.0,
+      "mrr": 0.3333333333333333,
+      "relevant_chunks": 2,
+      "retrieved_relevant": 2
+    },
+    {
+      "query_id": "Q019",
+      "language": "fr",
+      "strategy": "adaptive",
+      "top_k": 10,
+      "recall": 1.0,
+      "mrr": 0.3333333333333333,
+      "relevant_chunks": 2,
+      "retrieved_relevant": 2
+    },
+    {
+      "query_id": "Q021",
+      "language": "fr",
+      "strategy": "dense",
+      "top_k": 5,
+      "recall": 1.0,
+      "mrr": 0.5,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q021",
+      "language": "fr",
+      "strategy": "dense",
+      "top_k": 10,
+      "recall": 1.0,
+      "mrr": 0.5,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q021",
+      "language": "fr",
+      "strategy": "bm25",
+      "top_k": 5,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q021",
+      "language": "fr",
+      "strategy": "bm25",
+      "top_k": 10,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q021",
+      "language": "fr",
+      "strategy": "hybrid",
+      "top_k": 5,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q021",
+      "language": "fr",
+      "strategy": "hybrid",
+      "top_k": 10,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q021",
+      "language": "fr",
+      "strategy": "adaptive",
+      "top_k": 5,
+      "recall": 1.0,
+      "mrr": 0.5,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q021",
+      "language": "fr",
+      "strategy": "adaptive",
+      "top_k": 10,
+      "recall": 1.0,
+      "mrr": 0.5,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q023",
+      "language": "en",
+      "strategy": "dense",
+      "top_k": 5,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q023",
+      "language": "en",
+      "strategy": "dense",
+      "top_k": 10,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q023",
+      "language": "en",
+      "strategy": "bm25",
+      "top_k": 5,
+      "recall": 1.0,
+      "mrr": 0.3333333333333333,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q023",
+      "language": "en",
+      "strategy": "bm25",
+      "top_k": 10,
+      "recall": 1.0,
+      "mrr": 0.3333333333333333,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q023",
+      "language": "en",
+      "strategy": "hybrid",
+      "top_k": 5,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q023",
+      "language": "en",
+      "strategy": "hybrid",
+      "top_k": 10,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q023",
+      "language": "en",
+      "strategy": "adaptive",
+      "top_k": 5,
+      "recall": 1.0,
+      "mrr": 0.3333333333333333,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q023",
+      "language": "en",
+      "strategy": "adaptive",
+      "top_k": 10,
+      "recall": 1.0,
+      "mrr": 0.3333333333333333,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q025",
+      "language": "fr",
+      "strategy": "dense",
+      "top_k": 5,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q025",
+      "language": "fr",
+      "strategy": "dense",
+      "top_k": 10,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q025",
+      "language": "fr",
+      "strategy": "bm25",
+      "top_k": 5,
+      "recall": 0.0,
+      "mrr": 0.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 0
+    },
+    {
+      "query_id": "Q025",
+      "language": "fr",
+      "strategy": "bm25",
+      "top_k": 10,
+      "recall": 0.0,
+      "mrr": 0.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 0
+    },
+    {
+      "query_id": "Q025",
+      "language": "fr",
+      "strategy": "hybrid",
+      "top_k": 5,
+      "recall": 1.0,
+      "mrr": 0.2,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q025",
+      "language": "fr",
+      "strategy": "hybrid",
+      "top_k": 10,
+      "recall": 1.0,
+      "mrr": 0.2,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q025",
+      "language": "fr",
+      "strategy": "adaptive",
+      "top_k": 5,
+      "recall": 0.0,
+      "mrr": 0.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 0
+    },
+    {
+      "query_id": "Q025",
+      "language": "fr",
+      "strategy": "adaptive",
+      "top_k": 10,
+      "recall": 0.0,
+      "mrr": 0.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 0
+    },
+    {
+      "query_id": "Q027",
+      "language": "en",
+      "strategy": "dense",
+      "top_k": 5,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q027",
+      "language": "en",
+      "strategy": "dense",
+      "top_k": 10,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q027",
+      "language": "en",
+      "strategy": "bm25",
+      "top_k": 5,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q027",
+      "language": "en",
+      "strategy": "bm25",
+      "top_k": 10,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q027",
+      "language": "en",
+      "strategy": "hybrid",
+      "top_k": 5,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q027",
+      "language": "en",
+      "strategy": "hybrid",
+      "top_k": 10,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q027",
+      "language": "en",
+      "strategy": "adaptive",
+      "top_k": 5,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q027",
+      "language": "en",
+      "strategy": "adaptive",
+      "top_k": 10,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q029",
+      "language": "fr",
+      "strategy": "dense",
+      "top_k": 5,
+      "recall": 0.25,
+      "mrr": 0.5,
+      "relevant_chunks": 4,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q029",
+      "language": "fr",
+      "strategy": "dense",
+      "top_k": 10,
+      "recall": 0.25,
+      "mrr": 0.5,
+      "relevant_chunks": 4,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q029",
+      "language": "fr",
+      "strategy": "bm25",
+      "top_k": 5,
+      "recall": 0.0,
+      "mrr": 0.0,
+      "relevant_chunks": 4,
+      "retrieved_relevant": 0
+    },
+    {
+      "query_id": "Q029",
+      "language": "fr",
+      "strategy": "bm25",
+      "top_k": 10,
+      "recall": 0.0,
+      "mrr": 0.0,
+      "relevant_chunks": 4,
+      "retrieved_relevant": 0
+    },
+    {
+      "query_id": "Q029",
+      "language": "fr",
+      "strategy": "hybrid",
+      "top_k": 5,
+      "recall": 0.25,
+      "mrr": 0.25,
+      "relevant_chunks": 4,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q029",
+      "language": "fr",
+      "strategy": "hybrid",
+      "top_k": 10,
+      "recall": 0.25,
+      "mrr": 0.25,
+      "relevant_chunks": 4,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q029",
+      "language": "fr",
+      "strategy": "adaptive",
+      "top_k": 5,
+      "recall": 0.0,
+      "mrr": 0.0,
+      "relevant_chunks": 4,
+      "retrieved_relevant": 0
+    },
+    {
+      "query_id": "Q029",
+      "language": "fr",
+      "strategy": "adaptive",
+      "top_k": 10,
+      "recall": 0.0,
+      "mrr": 0.0,
+      "relevant_chunks": 4,
+      "retrieved_relevant": 0
+    },
+    {
+      "query_id": "Q031",
+      "language": "fr",
+      "strategy": "dense",
+      "top_k": 5,
+      "recall": 0.2,
+      "mrr": 0.5,
+      "relevant_chunks": 5,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q031",
+      "language": "fr",
+      "strategy": "dense",
+      "top_k": 10,
+      "recall": 0.2,
+      "mrr": 0.5,
+      "relevant_chunks": 5,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q031",
+      "language": "fr",
+      "strategy": "bm25",
+      "top_k": 5,
+      "recall": 0.2,
+      "mrr": 0.5,
+      "relevant_chunks": 5,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q031",
+      "language": "fr",
+      "strategy": "bm25",
+      "top_k": 10,
+      "recall": 0.2,
+      "mrr": 0.5,
+      "relevant_chunks": 5,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q031",
+      "language": "fr",
+      "strategy": "hybrid",
+      "top_k": 5,
+      "recall": 0.2,
+      "mrr": 0.5,
+      "relevant_chunks": 5,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q031",
+      "language": "fr",
+      "strategy": "hybrid",
+      "top_k": 10,
+      "recall": 0.2,
+      "mrr": 0.5,
+      "relevant_chunks": 5,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q031",
+      "language": "fr",
+      "strategy": "adaptive",
+      "top_k": 5,
+      "recall": 0.2,
+      "mrr": 0.5,
+      "relevant_chunks": 5,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q031",
+      "language": "fr",
+      "strategy": "adaptive",
+      "top_k": 10,
+      "recall": 0.2,
+      "mrr": 0.5,
+      "relevant_chunks": 5,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q033",
+      "language": "en",
+      "strategy": "dense",
+      "top_k": 5,
+      "recall": 0.5,
+      "mrr": 1.0,
+      "relevant_chunks": 2,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q033",
+      "language": "en",
+      "strategy": "dense",
+      "top_k": 10,
+      "recall": 0.5,
+      "mrr": 1.0,
+      "relevant_chunks": 2,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q033",
+      "language": "en",
+      "strategy": "bm25",
+      "top_k": 5,
+      "recall": 0.0,
+      "mrr": 0.0,
+      "relevant_chunks": 2,
+      "retrieved_relevant": 0
+    },
+    {
+      "query_id": "Q033",
+      "language": "en",
+      "strategy": "bm25",
+      "top_k": 10,
+      "recall": 0.0,
+      "mrr": 0.0,
+      "relevant_chunks": 2,
+      "retrieved_relevant": 0
+    },
+    {
+      "query_id": "Q033",
+      "language": "en",
+      "strategy": "hybrid",
+      "top_k": 5,
+      "recall": 0.5,
+      "mrr": 0.25,
+      "relevant_chunks": 2,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q033",
+      "language": "en",
+      "strategy": "hybrid",
+      "top_k": 10,
+      "recall": 0.5,
+      "mrr": 0.25,
+      "relevant_chunks": 2,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q033",
+      "language": "en",
+      "strategy": "adaptive",
+      "top_k": 5,
+      "recall": 0.5,
+      "mrr": 1.0,
+      "relevant_chunks": 2,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q033",
+      "language": "en",
+      "strategy": "adaptive",
+      "top_k": 10,
+      "recall": 0.5,
+      "mrr": 1.0,
+      "relevant_chunks": 2,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q035",
+      "language": "fr",
+      "strategy": "dense",
+      "top_k": 5,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q035",
+      "language": "fr",
+      "strategy": "dense",
+      "top_k": 10,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q035",
+      "language": "fr",
+      "strategy": "bm25",
+      "top_k": 5,
+      "recall": 0.0,
+      "mrr": 0.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 0
+    },
+    {
+      "query_id": "Q035",
+      "language": "fr",
+      "strategy": "bm25",
+      "top_k": 10,
+      "recall": 0.0,
+      "mrr": 0.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 0
+    },
+    {
+      "query_id": "Q035",
+      "language": "fr",
+      "strategy": "hybrid",
+      "top_k": 5,
+      "recall": 0.0,
+      "mrr": 0.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 0
+    },
+    {
+      "query_id": "Q035",
+      "language": "fr",
+      "strategy": "hybrid",
+      "top_k": 10,
+      "recall": 1.0,
+      "mrr": 0.16666666666666666,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q035",
+      "language": "fr",
+      "strategy": "adaptive",
+      "top_k": 5,
+      "recall": 0.0,
+      "mrr": 0.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 0
+    },
+    {
+      "query_id": "Q035",
+      "language": "fr",
+      "strategy": "adaptive",
+      "top_k": 10,
+      "recall": 0.0,
+      "mrr": 0.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 0
+    },
+    {
+      "query_id": "Q038",
+      "language": "en",
+      "strategy": "dense",
+      "top_k": 5,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q038",
+      "language": "en",
+      "strategy": "dense",
+      "top_k": 10,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q038",
+      "language": "en",
+      "strategy": "bm25",
+      "top_k": 5,
+      "recall": 0.0,
+      "mrr": 0.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 0
+    },
+    {
+      "query_id": "Q038",
+      "language": "en",
+      "strategy": "bm25",
+      "top_k": 10,
+      "recall": 0.0,
+      "mrr": 0.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 0
+    },
+    {
+      "query_id": "Q038",
+      "language": "en",
+      "strategy": "hybrid",
+      "top_k": 5,
+      "recall": 1.0,
+      "mrr": 0.5,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q038",
+      "language": "en",
+      "strategy": "hybrid",
+      "top_k": 10,
+      "recall": 1.0,
+      "mrr": 0.5,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q038",
+      "language": "en",
+      "strategy": "adaptive",
+      "top_k": 5,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q038",
+      "language": "en",
+      "strategy": "adaptive",
+      "top_k": 10,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q041",
+      "language": "en",
+      "strategy": "dense",
+      "top_k": 5,
+      "recall": 1.0,
+      "mrr": 0.5,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q041",
+      "language": "en",
+      "strategy": "dense",
+      "top_k": 10,
+      "recall": 1.0,
+      "mrr": 0.5,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q041",
+      "language": "en",
+      "strategy": "bm25",
+      "top_k": 5,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q041",
+      "language": "en",
+      "strategy": "bm25",
+      "top_k": 10,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q041",
+      "language": "en",
+      "strategy": "hybrid",
+      "top_k": 5,
+      "recall": 1.0,
+      "mrr": 0.5,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q041",
+      "language": "en",
+      "strategy": "hybrid",
+      "top_k": 10,
+      "recall": 1.0,
+      "mrr": 0.5,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q041",
+      "language": "en",
+      "strategy": "adaptive",
+      "top_k": 5,
+      "recall": 1.0,
+      "mrr": 0.5,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q041",
+      "language": "en",
+      "strategy": "adaptive",
+      "top_k": 10,
+      "recall": 1.0,
+      "mrr": 0.5,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q043",
+      "language": "fr",
+      "strategy": "dense",
+      "top_k": 5,
+      "recall": 1.0,
+      "mrr": 0.5,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q043",
+      "language": "fr",
+      "strategy": "dense",
+      "top_k": 10,
+      "recall": 1.0,
+      "mrr": 0.5,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q043",
+      "language": "fr",
+      "strategy": "bm25",
+      "top_k": 5,
+      "recall": 1.0,
+      "mrr": 0.3333333333333333,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q043",
+      "language": "fr",
+      "strategy": "bm25",
+      "top_k": 10,
+      "recall": 1.0,
+      "mrr": 0.3333333333333333,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q043",
+      "language": "fr",
+      "strategy": "hybrid",
+      "top_k": 5,
+      "recall": 1.0,
+      "mrr": 0.5,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q043",
+      "language": "fr",
+      "strategy": "hybrid",
+      "top_k": 10,
+      "recall": 1.0,
+      "mrr": 0.5,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q043",
+      "language": "fr",
+      "strategy": "adaptive",
+      "top_k": 5,
+      "recall": 1.0,
+      "mrr": 0.3333333333333333,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q043",
+      "language": "fr",
+      "strategy": "adaptive",
+      "top_k": 10,
+      "recall": 1.0,
+      "mrr": 0.3333333333333333,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q045",
+      "language": "en",
+      "strategy": "dense",
+      "top_k": 5,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q045",
+      "language": "en",
+      "strategy": "dense",
+      "top_k": 10,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q045",
+      "language": "en",
+      "strategy": "bm25",
+      "top_k": 5,
+      "recall": 1.0,
+      "mrr": 0.5,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q045",
+      "language": "en",
+      "strategy": "bm25",
+      "top_k": 10,
+      "recall": 1.0,
+      "mrr": 0.5,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q045",
+      "language": "en",
+      "strategy": "hybrid",
+      "top_k": 5,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q045",
+      "language": "en",
+      "strategy": "hybrid",
+      "top_k": 10,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q045",
+      "language": "en",
+      "strategy": "adaptive",
+      "top_k": 5,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q045",
+      "language": "en",
+      "strategy": "adaptive",
+      "top_k": 10,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q047",
+      "language": "fr",
+      "strategy": "dense",
+      "top_k": 5,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q047",
+      "language": "fr",
+      "strategy": "dense",
+      "top_k": 10,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q047",
+      "language": "fr",
+      "strategy": "bm25",
+      "top_k": 5,
+      "recall": 1.0,
+      "mrr": 0.3333333333333333,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q047",
+      "language": "fr",
+      "strategy": "bm25",
+      "top_k": 10,
+      "recall": 1.0,
+      "mrr": 0.3333333333333333,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q047",
+      "language": "fr",
+      "strategy": "hybrid",
+      "top_k": 5,
+      "recall": 1.0,
+      "mrr": 0.5,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q047",
+      "language": "fr",
+      "strategy": "hybrid",
+      "top_k": 10,
+      "recall": 1.0,
+      "mrr": 0.5,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q047",
+      "language": "fr",
+      "strategy": "adaptive",
+      "top_k": 5,
+      "recall": 1.0,
+      "mrr": 0.3333333333333333,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q047",
+      "language": "fr",
+      "strategy": "adaptive",
+      "top_k": 10,
+      "recall": 1.0,
+      "mrr": 0.3333333333333333,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q049",
+      "language": "fr",
+      "strategy": "dense",
+      "top_k": 5,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q049",
+      "language": "fr",
+      "strategy": "dense",
+      "top_k": 10,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q049",
+      "language": "fr",
+      "strategy": "bm25",
+      "top_k": 5,
+      "recall": 0.0,
+      "mrr": 0.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 0
+    },
+    {
+      "query_id": "Q049",
+      "language": "fr",
+      "strategy": "bm25",
+      "top_k": 10,
+      "recall": 0.0,
+      "mrr": 0.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 0
+    },
+    {
+      "query_id": "Q049",
+      "language": "fr",
+      "strategy": "hybrid",
+      "top_k": 5,
+      "recall": 1.0,
+      "mrr": 0.2,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q049",
+      "language": "fr",
+      "strategy": "hybrid",
+      "top_k": 10,
+      "recall": 1.0,
+      "mrr": 0.2,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q049",
+      "language": "fr",
+      "strategy": "adaptive",
+      "top_k": 5,
+      "recall": 0.0,
+      "mrr": 0.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 0
+    },
+    {
+      "query_id": "Q049",
+      "language": "fr",
+      "strategy": "adaptive",
+      "top_k": 10,
+      "recall": 0.0,
+      "mrr": 0.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 0
+    },
+    {
+      "query_id": "Q052",
+      "language": "en",
+      "strategy": "dense",
+      "top_k": 5,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q052",
+      "language": "en",
+      "strategy": "dense",
+      "top_k": 10,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q052",
+      "language": "en",
+      "strategy": "bm25",
+      "top_k": 5,
+      "recall": 0.0,
+      "mrr": 0.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 0
+    },
+    {
+      "query_id": "Q052",
+      "language": "en",
+      "strategy": "bm25",
+      "top_k": 10,
+      "recall": 1.0,
+      "mrr": 0.16666666666666666,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q052",
+      "language": "en",
+      "strategy": "hybrid",
+      "top_k": 5,
+      "recall": 1.0,
+      "mrr": 0.5,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q052",
+      "language": "en",
+      "strategy": "hybrid",
+      "top_k": 10,
+      "recall": 1.0,
+      "mrr": 0.5,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q052",
+      "language": "en",
+      "strategy": "adaptive",
+      "top_k": 5,
+      "recall": 0.0,
+      "mrr": 0.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 0
+    },
+    {
+      "query_id": "Q052",
+      "language": "en",
+      "strategy": "adaptive",
+      "top_k": 10,
+      "recall": 1.0,
+      "mrr": 0.16666666666666666,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q053",
+      "language": "fr",
+      "strategy": "dense",
+      "top_k": 5,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q053",
+      "language": "fr",
+      "strategy": "dense",
+      "top_k": 10,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q053",
+      "language": "fr",
+      "strategy": "bm25",
+      "top_k": 5,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q053",
+      "language": "fr",
+      "strategy": "bm25",
+      "top_k": 10,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q053",
+      "language": "fr",
+      "strategy": "hybrid",
+      "top_k": 5,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q053",
+      "language": "fr",
+      "strategy": "hybrid",
+      "top_k": 10,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q053",
+      "language": "fr",
+      "strategy": "adaptive",
+      "top_k": 5,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    },
+    {
+      "query_id": "Q053",
+      "language": "fr",
+      "strategy": "adaptive",
+      "top_k": 10,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "relevant_chunks": 1,
+      "retrieved_relevant": 1
+    }
+  ]
+}

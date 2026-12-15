@@ -1,0 +1,50 @@
+    def _check_lexical_support(self, sentence, sources):
+        """
+        Estime le recouvrement lexical entre une affirmation
+        et les sources citées.
+
+        Ce contrôle est indicatif et ne prouve pas l'entailment.
+        """
+
+        claim_keywords = self._extract_keywords(sentence)
+
+        if len(claim_keywords) < 2:
+            return {
+                "status": "insufficient_text",
+                "overlap": 0.0,
+                "matched_keywords": []
+            }
+
+        best_score = 0.0
+        best_matches = []
+
+        for source in sources:
+            source_text = source.get("text", "")
+
+            if not isinstance(source_text, str):
+                continue
+
+            source_keywords = self._extract_keywords(source_text)
+
+            if not source_keywords:
+                continue
+
+            matched = claim_keywords.intersection(source_keywords)
+            score = len(matched) / len(claim_keywords)
+
+            if score > best_score:
+                best_score = score
+                best_matches = sorted(matched)
+
+        if best_score >= 0.5:
+            status = "lexically_supported"
+        elif best_score >= 0.2:
+            status = "partial_support"
+        else:
+            status = "low_lexical_support"
+
+        return {
+            "status": status,
+            "overlap": round(best_score, 3),
+            "matched_keywords": best_matches
+        }

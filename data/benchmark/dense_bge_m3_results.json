@@ -1,0 +1,1536 @@
+{
+  "method": "Dense BGE-M3",
+  "collection": "compliance_legal_chunks",
+  "total_points": 1605,
+  "total_questions": 56,
+  "search_scope": "global_no_document_filter",
+  "metrics": {
+    "precision@5": 0.16071428571428573,
+    "recall@5": 0.7619047619047619,
+    "mrr@5": 0.5979166666666667,
+    "precision@10": 0.09642857142857143,
+    "recall@10": 0.8898809523809523,
+    "mrr@10": 0.6149730725623582
+  },
+  "elapsed_seconds": 19.851884841918945,
+  "per_question": [
+    {
+      "query_id": "Q001",
+      "question": "Quel droit fondamental est garanti par la Constitution selon l'article premier?",
+      "relevant_ids": [
+        "1"
+      ],
+      "retrieved_ids": [
+        "1",
+        "547",
+        "386",
+        "1175",
+        "798",
+        "336",
+        "1536",
+        "1061",
+        "1152",
+        "1154"
+      ],
+      "metrics": {
+        "precision@5": 0.2,
+        "recall@5": 1.0,
+        "mrr@5": 1.0,
+        "precision@10": 0.1,
+        "recall@10": 1.0,
+        "mrr@10": 1.0
+      }
+    },
+    {
+      "query_id": "Q002",
+      "question": "ما هي الشروط التي يجب أن يتوفر عليها معالجة البيانات الشخصية حسب المادة الأولى؟",
+      "relevant_ids": [
+        "1"
+      ],
+      "retrieved_ids": [
+        "398",
+        "393",
+        "399",
+        "1417",
+        "1256",
+        "200",
+        "392",
+        "199",
+        "206",
+        "62"
+      ],
+      "metrics": {
+        "precision@5": 0.0,
+        "recall@5": 0.0,
+        "mrr@5": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "mrr@10": 0.0
+      }
+    },
+    {
+      "query_id": "Q003",
+      "question": "Quel est l'objet principal du règlement tel que défini dans l'article premier?",
+      "relevant_ids": [
+        "191"
+      ],
+      "retrieved_ids": [
+        "648",
+        "881",
+        "645",
+        "1234",
+        "1407",
+        "191",
+        "279",
+        "653",
+        "1116",
+        "386"
+      ],
+      "metrics": {
+        "precision@5": 0.0,
+        "recall@5": 0.0,
+        "mrr@5": 0.0,
+        "precision@10": 0.1,
+        "recall@10": 1.0,
+        "mrr@10": 0.16666666666666666
+      }
+    },
+    {
+      "query_id": "Q004",
+      "question": "ما هو المبدأ المتعلق بحرية نقل البيانات الشخصية داخل الاتحاد كما جاء في المادة الأولى؟",
+      "relevant_ids": [
+        "191"
+      ],
+      "retrieved_ids": [
+        "386",
+        "191",
+        "339",
+        "338",
+        "337",
+        "336",
+        "108",
+        "112",
+        "107",
+        "111"
+      ],
+      "metrics": {
+        "precision@5": 0.2,
+        "recall@5": 1.0,
+        "mrr@5": 0.5,
+        "precision@10": 0.1,
+        "recall@10": 1.0,
+        "mrr@10": 0.5
+      }
+    },
+    {
+      "query_id": "Q005",
+      "question": "What does the Regulation establish regarding the protection of natural persons and the free movement of personal data?",
+      "relevant_ids": [
+        "386"
+      ],
+      "retrieved_ids": [
+        "386",
+        "339",
+        "336",
+        "1155",
+        "107",
+        "191",
+        "338",
+        "337",
+        "112",
+        "1154"
+      ],
+      "metrics": {
+        "precision@5": 0.2,
+        "recall@5": 1.0,
+        "mrr@5": 1.0,
+        "precision@10": 0.1,
+        "recall@10": 1.0,
+        "mrr@10": 1.0
+      }
+    },
+    {
+      "query_id": "Q006",
+      "question": "ما هو الهدف الرئيسي لهذا التنظيم وفقًا للمادة الأولى؟",
+      "relevant_ids": [
+        "386"
+      ],
+      "retrieved_ids": [
+        "1407",
+        "1234",
+        "648",
+        "881",
+        "191",
+        "645",
+        "386",
+        "279",
+        "313",
+        "1458"
+      ],
+      "metrics": {
+        "precision@5": 0.0,
+        "recall@5": 0.0,
+        "mrr@5": 0.0,
+        "precision@10": 0.1,
+        "recall@10": 1.0,
+        "mrr@10": 0.14285714285714285
+      }
+    },
+    {
+      "query_id": "Q007",
+      "question": "What are the main objectives of the AI Regulation according to Article 1?",
+      "relevant_ids": [
+        "1407"
+      ],
+      "retrieved_ids": [
+        "1234",
+        "1407",
+        "648",
+        "881",
+        "1235",
+        "1408",
+        "1409",
+        "1420",
+        "1232",
+        "1495"
+      ],
+      "metrics": {
+        "precision@5": 0.2,
+        "recall@5": 1.0,
+        "mrr@5": 0.5,
+        "precision@10": 0.1,
+        "recall@10": 1.0,
+        "mrr@10": 0.5
+      }
+    },
+    {
+      "query_id": "Q008",
+      "question": "ما هي الفئات التي يهدف هذا التنظيم إلى دعمها وفقًا للمادة 1؟",
+      "relevant_ids": [
+        "1407"
+      ],
+      "retrieved_ids": [
+        "1407",
+        "1234",
+        "881",
+        "648",
+        "279",
+        "645",
+        "313",
+        "434",
+        "485",
+        "1327"
+      ],
+      "metrics": {
+        "precision@5": 0.2,
+        "recall@5": 1.0,
+        "mrr@5": 1.0,
+        "precision@10": 0.1,
+        "recall@10": 1.0,
+        "mrr@10": 1.0
+      }
+    },
+    {
+      "query_id": "Q009",
+      "question": "Quel est l’objectif principal du présent règlement selon l’article premier ?",
+      "relevant_ids": [
+        "648"
+      ],
+      "retrieved_ids": [
+        "648",
+        "881",
+        "645",
+        "1234",
+        "1407",
+        "1116",
+        "191",
+        "513",
+        "1087",
+        "279"
+      ],
+      "metrics": {
+        "precision@5": 0.2,
+        "recall@5": 1.0,
+        "mrr@5": 1.0,
+        "precision@10": 0.1,
+        "recall@10": 1.0,
+        "mrr@10": 1.0
+      }
+    },
+    {
+      "query_id": "Q010",
+      "question": "ما هي المجالات الرئيسية التي ينظمها قانون الذكاء الاصطناعي وفقًا للمادة الأولى؟",
+      "relevant_ids": [
+        "648"
+      ],
+      "retrieved_ids": [
+        "1407",
+        "1234",
+        "1370",
+        "1566",
+        "1371",
+        "1567",
+        "648",
+        "881",
+        "1388",
+        "1304"
+      ],
+      "metrics": {
+        "precision@5": 0.0,
+        "recall@5": 0.0,
+        "mrr@5": 0.0,
+        "precision@10": 0.1,
+        "recall@10": 1.0,
+        "mrr@10": 0.14285714285714285
+      }
+    },
+    {
+      "query_id": "Q011",
+      "question": "What are the main objectives of the AI Regulation according to Article 1?",
+      "relevant_ids": [
+        "1234"
+      ],
+      "retrieved_ids": [
+        "1234",
+        "1407",
+        "648",
+        "881",
+        "1235",
+        "1408",
+        "1409",
+        "1420",
+        "1232",
+        "1495"
+      ],
+      "metrics": {
+        "precision@5": 0.2,
+        "recall@5": 1.0,
+        "mrr@5": 1.0,
+        "precision@10": 0.1,
+        "recall@10": 1.0,
+        "mrr@10": 1.0
+      }
+    },
+    {
+      "query_id": "Q012",
+      "question": "ما الفئة من المؤسسات التي يوليها النص اهتمامًا خاصًا ضمن تدابير دعم الابتكار؟",
+      "relevant_ids": [
+        "1234"
+      ],
+      "retrieved_ids": [
+        "1220",
+        "1508",
+        "1323",
+        "622",
+        "1086",
+        "1509",
+        "773",
+        "527",
+        "1019",
+        "822"
+      ],
+      "metrics": {
+        "precision@5": 0.0,
+        "recall@5": 0.0,
+        "mrr@5": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "mrr@10": 0.0
+      }
+    },
+    {
+      "query_id": "Q013",
+      "question": "À quels types de traitement de données personnelles la loi s’applique‑t‑elle selon l’article 2 ?",
+      "relevant_ids": [
+        "2"
+      ],
+      "retrieved_ids": [
+        "2",
+        "387",
+        "884",
+        "1236",
+        "192",
+        "1409",
+        "398",
+        "227",
+        "114",
+        "205"
+      ],
+      "metrics": {
+        "precision@5": 0.2,
+        "recall@5": 1.0,
+        "mrr@5": 1.0,
+        "precision@10": 0.1,
+        "recall@10": 1.0,
+        "mrr@10": 1.0
+      }
+    },
+    {
+      "query_id": "Q014",
+      "question": "ما هي الأنواع التي يشملها تطبيق القانون وفقاً للمادة 2؟",
+      "relevant_ids": [
+        "2"
+      ],
+      "retrieved_ids": [
+        "2",
+        "884",
+        "1236",
+        "387",
+        "650",
+        "883",
+        "1409",
+        "649",
+        "651",
+        "192"
+      ],
+      "metrics": {
+        "precision@5": 0.2,
+        "recall@5": 1.0,
+        "mrr@5": 1.0,
+        "precision@10": 0.1,
+        "recall@10": 1.0,
+        "mrr@10": 1.0
+      }
+    },
+    {
+      "query_id": "Q015",
+      "question": "À quels traitements de données à caractère personnel le présent règlement ne s'applique-t-il pas selon le paragraphe 2 ?",
+      "relevant_ids": [
+        "192"
+      ],
+      "retrieved_ids": [
+        "192",
+        "884",
+        "114",
+        "650",
+        "387",
+        "3",
+        "193",
+        "883",
+        "116",
+        "1236"
+      ],
+      "metrics": {
+        "precision@5": 0.2,
+        "recall@5": 1.0,
+        "mrr@5": 1.0,
+        "precision@10": 0.1,
+        "recall@10": 1.0,
+        "mrr@10": 1.0
+      }
+    },
+    {
+      "query_id": "Q016",
+      "question": "ما هو نطاق التطبيق المادي للائحة وفقًا للفقرة الأولى من المادة 2؟",
+      "relevant_ids": [
+        "192"
+      ],
+      "retrieved_ids": [
+        "387",
+        "649",
+        "882",
+        "650",
+        "651",
+        "192",
+        "227",
+        "885",
+        "884",
+        "2"
+      ],
+      "metrics": {
+        "precision@5": 0.0,
+        "recall@5": 0.0,
+        "mrr@5": 0.0,
+        "precision@10": 0.1,
+        "recall@10": 1.0,
+        "mrr@10": 0.16666666666666666
+      }
+    },
+    {
+      "query_id": "Q017",
+      "question": "What types of processing does Article 2(1) of the GDPR cover?",
+      "relevant_ids": [
+        "387"
+      ],
+      "retrieved_ids": [
+        "398",
+        "387",
+        "1155",
+        "342",
+        "389",
+        "1409",
+        "423",
+        "1236",
+        "428",
+        "1154"
+      ],
+      "metrics": {
+        "precision@5": 0.2,
+        "recall@5": 1.0,
+        "mrr@5": 0.5,
+        "precision@10": 0.1,
+        "recall@10": 1.0,
+        "mrr@10": 0.5
+      }
+    },
+    {
+      "query_id": "Q018",
+      "question": "ما هي الفئات التي لا يشملها اللائحة وفقًا للفقرة (د) من المادة 2؟",
+      "relevant_ids": [
+        "387"
+      ],
+      "retrieved_ids": [
+        "387",
+        "883",
+        "650",
+        "1236",
+        "192",
+        "1409",
+        "651",
+        "884",
+        "1408",
+        "649"
+      ],
+      "metrics": {
+        "precision@5": 0.2,
+        "recall@5": 1.0,
+        "mrr@5": 1.0,
+        "precision@10": 0.1,
+        "recall@10": 1.0,
+        "mrr@10": 1.0
+      }
+    },
+    {
+      "query_id": "Q019",
+      "question": "À quels acteurs le règlement s’applique‑t‑il lorsqu’ils sont établis ou situés dans un pays tiers mais que les sorties du système d’IA sont utilisées dans l’Union ?",
+      "relevant_ids": [
+        "882",
+        "883"
+      ],
+      "retrieved_ids": [
+        "524",
+        "882",
+        "649",
+        "883",
+        "650",
+        "1161",
+        "794",
+        "1041",
+        "651",
+        "525"
+      ],
+      "metrics": {
+        "precision@5": 0.4,
+        "recall@5": 1.0,
+        "mrr@5": 0.5,
+        "precision@10": 0.2,
+        "recall@10": 1.0,
+        "mrr@10": 0.5
+      }
+    },
+    {
+      "query_id": "Q020",
+      "question": "ما هي الحالات التي لا ينطبق فيها هذا التنظيم وفقًا للفقرة 3 من المادة 2؟",
+      "relevant_ids": [
+        "1408",
+        "1409"
+      ],
+      "retrieved_ids": [
+        "883",
+        "650",
+        "3",
+        "651",
+        "192",
+        "884",
+        "649",
+        "387",
+        "1408",
+        "1236"
+      ],
+      "metrics": {
+        "precision@5": 0.0,
+        "recall@5": 0.0,
+        "mrr@5": 0.0,
+        "precision@10": 0.1,
+        "recall@10": 0.5,
+        "mrr@10": 0.1111111111111111
+      }
+    },
+    {
+      "query_id": "Q021",
+      "question": "À quelles catégories de fournisseurs, déployeurs et autres acteurs le règlement s’applique‑t‑il selon le paragraphe 1 ?",
+      "relevant_ids": [
+        "649"
+      ],
+      "retrieved_ids": [
+        "882",
+        "649",
+        "1408",
+        "1235",
+        "650",
+        "792",
+        "703",
+        "940",
+        "1039",
+        "883"
+      ],
+      "metrics": {
+        "precision@5": 0.2,
+        "recall@5": 1.0,
+        "mrr@5": 0.5,
+        "precision@10": 0.1,
+        "recall@10": 1.0,
+        "mrr@10": 0.5
+      }
+    },
+    {
+      "query_id": "Q022",
+      "question": "ما هو نطاق عدم تطبيق هذا التنظيم على أنظمة الذكاء الاصطناعي المستخدمة لأغراض عسكرية أو دفاعية وفقاً للفقرة 3؟",
+      "relevant_ids": [
+        "649",
+        "650",
+        "651"
+      ],
+      "retrieved_ids": [
+        "883",
+        "1408",
+        "1235",
+        "650",
+        "1236",
+        "1409",
+        "649",
+        "526",
+        "1162",
+        "651"
+      ],
+      "metrics": {
+        "precision@5": 0.2,
+        "recall@5": 0.3333333333333333,
+        "mrr@5": 0.25,
+        "precision@10": 0.3,
+        "recall@10": 1.0,
+        "mrr@10": 0.25
+      }
+    },
+    {
+      "query_id": "Q023",
+      "question": "Who does Article 2(1)(a) state the Regulation applies to?",
+      "relevant_ids": [
+        "1235"
+      ],
+      "retrieved_ids": [
+        "1235",
+        "1408",
+        "387",
+        "1236",
+        "1409",
+        "882",
+        "884",
+        "649",
+        "1577",
+        "650"
+      ],
+      "metrics": {
+        "precision@5": 0.2,
+        "recall@5": 1.0,
+        "mrr@5": 1.0,
+        "precision@10": 0.1,
+        "recall@10": 1.0,
+        "mrr@10": 1.0
+      }
+    },
+    {
+      "query_id": "Q024",
+      "question": "من هم الأطراف التي يشملها النص في الفقرة (1)(a) من المادة 2؟",
+      "relevant_ids": [
+        "1235"
+      ],
+      "retrieved_ids": [
+        "1408",
+        "882",
+        "1235",
+        "419",
+        "649",
+        "1547",
+        "650",
+        "1352",
+        "883",
+        "464"
+      ],
+      "metrics": {
+        "precision@5": 0.2,
+        "recall@5": 1.0,
+        "mrr@5": 0.3333333333333333,
+        "precision@10": 0.1,
+        "recall@10": 1.0,
+        "mrr@10": 0.3333333333333333
+      }
+    },
+    {
+      "query_id": "Q025",
+      "question": "Dans quels cas la loi n'est‑elle pas applicable aux traitements de données à caractère personnel selon l'article 3 ?",
+      "relevant_ids": [
+        "3"
+      ],
+      "retrieved_ids": [
+        "3",
+        "192",
+        "16",
+        "114",
+        "193",
+        "1011",
+        "398",
+        "767",
+        "113",
+        "884"
+      ],
+      "metrics": {
+        "precision@5": 0.2,
+        "recall@5": 1.0,
+        "mrr@5": 1.0,
+        "precision@10": 0.1,
+        "recall@10": 1.0,
+        "mrr@10": 1.0
+      }
+    },
+    {
+      "query_id": "Q026",
+      "question": "متى لا تُطبق هذه القاعدة على معالجة البيانات الشخصية وفقاً للمادة 3؟",
+      "relevant_ids": [
+        "3"
+      ],
+      "retrieved_ids": [
+        "3",
+        "192",
+        "16",
+        "114",
+        "398",
+        "388",
+        "1236",
+        "650",
+        "1409",
+        "401"
+      ],
+      "metrics": {
+        "precision@5": 0.2,
+        "recall@5": 1.0,
+        "mrr@5": 1.0,
+        "precision@10": 0.1,
+        "recall@10": 1.0,
+        "mrr@10": 1.0
+      }
+    },
+    {
+      "query_id": "Q027",
+      "question": "What is the territorial scope of the Regulation for controllers or processors established in the Union?",
+      "relevant_ids": [
+        "388"
+      ],
+      "retrieved_ids": [
+        "388",
+        "419",
+        "1235",
+        "1408",
+        "1337",
+        "1522",
+        "372",
+        "342",
+        "512",
+        "649"
+      ],
+      "metrics": {
+        "precision@5": 0.2,
+        "recall@5": 1.0,
+        "mrr@5": 1.0,
+        "precision@10": 0.1,
+        "recall@10": 1.0,
+        "mrr@10": 1.0
+      }
+    },
+    {
+      "query_id": "Q028",
+      "question": "ما هي الشروط التي تجعل تطبيق هذا التنظيم يطال معالجة البيانات الشخصية من قبل مراقب غير مقيم في الاتحاد؟",
+      "relevant_ids": [
+        "388"
+      ],
+      "retrieved_ids": [
+        "388",
+        "118",
+        "193",
+        "343",
+        "165",
+        "149",
+        "339",
+        "1409",
+        "112",
+        "168"
+      ],
+      "metrics": {
+        "precision@5": 0.2,
+        "recall@5": 1.0,
+        "mrr@5": 1.0,
+        "precision@10": 0.1,
+        "recall@10": 1.0,
+        "mrr@10": 1.0
+      }
+    },
+    {
+      "query_id": "Q029",
+      "question": "Quelle est la définition juridique de « fournisseur » selon l'article 3 du règlement ?",
+      "relevant_ids": [
+        "886"
+      ],
+      "retrieved_ids": [
+        "652",
+        "886",
+        "888",
+        "653",
+        "887",
+        "1237",
+        "1410",
+        "659",
+        "703",
+        "660"
+      ],
+      "metrics": {
+        "precision@5": 0.2,
+        "recall@5": 1.0,
+        "mrr@5": 0.5,
+        "precision@10": 0.1,
+        "recall@10": 1.0,
+        "mrr@10": 0.5
+      }
+    },
+    {
+      "query_id": "Q030",
+      "question": "ما هو تعريف «المُنشِّئ» (déployeur) وفقًا للمادة 3 من اللائحة؟",
+      "relevant_ids": [
+        "886"
+      ],
+      "retrieved_ids": [
+        "1410",
+        "652",
+        "886",
+        "1237",
+        "1415",
+        "659",
+        "943",
+        "948",
+        "653",
+        "887"
+      ],
+      "metrics": {
+        "precision@5": 0.2,
+        "recall@5": 1.0,
+        "mrr@5": 0.3333333333333333,
+        "precision@10": 0.1,
+        "recall@10": 1.0,
+        "mrr@10": 0.3333333333333333
+      }
+    },
+    {
+      "query_id": "Q031",
+      "question": "Quel terme désigne la personne ou l'entité qui développe ou fait développer un système d'IA et le met sur le marché selon l'Article 3?",
+      "relevant_ids": [
+        "652"
+      ],
+      "retrieved_ids": [
+        "886",
+        "652",
+        "1410",
+        "1237",
+        "887",
+        "658",
+        "901",
+        "649",
+        "657",
+        "704"
+      ],
+      "metrics": {
+        "precision@5": 0.2,
+        "recall@5": 1.0,
+        "mrr@5": 0.5,
+        "precision@10": 0.1,
+        "recall@10": 1.0,
+        "mrr@10": 0.5
+      }
+    },
+    {
+      "query_id": "Q032",
+      "question": "ما هو المصطلح الذي يُعرّف كجهة تستخدم نظام IA تحت سلطتها الخاصة وليس في نشاط شخصي غير مهني وفقًا للمادة 3؟",
+      "relevant_ids": [
+        "652"
+      ],
+      "retrieved_ids": [
+        "526",
+        "883",
+        "524",
+        "650",
+        "1123",
+        "857",
+        "1124",
+        "1126",
+        "886",
+        "652"
+      ],
+      "metrics": {
+        "precision@5": 0.0,
+        "recall@5": 0.0,
+        "mrr@5": 0.0,
+        "precision@10": 0.1,
+        "recall@10": 1.0,
+        "mrr@10": 0.1
+      }
+    },
+    {
+      "query_id": "Q033",
+      "question": "What is the definition of a ‘provider’ under the AI Act?",
+      "relevant_ids": [
+        "1237"
+      ],
+      "retrieved_ids": [
+        "1237",
+        "1410",
+        "1447",
+        "1271",
+        "1303",
+        "1484",
+        "703",
+        "940",
+        "1272",
+        "1448"
+      ],
+      "metrics": {
+        "precision@5": 0.2,
+        "recall@5": 1.0,
+        "mrr@5": 1.0,
+        "precision@10": 0.1,
+        "recall@10": 1.0,
+        "mrr@10": 1.0
+      }
+    },
+    {
+      "query_id": "Q034",
+      "question": "ما هو تعريف ‘الموزّع’ وفقاً للمادة 3 من قانون الذكاء الاصطناعي للاتحاد الأوروبي؟",
+      "relevant_ids": [
+        "1237"
+      ],
+      "retrieved_ids": [
+        "886",
+        "652",
+        "1410",
+        "888",
+        "1237",
+        "1412",
+        "1268",
+        "1444",
+        "1241",
+        "657"
+      ],
+      "metrics": {
+        "precision@5": 0.2,
+        "recall@5": 1.0,
+        "mrr@5": 0.2,
+        "precision@10": 0.1,
+        "recall@10": 1.0,
+        "mrr@10": 0.2
+      }
+    },
+    {
+      "query_id": "Q035",
+      "question": "Selon l'article 4, quelles informations sont exclues de la définition des données à caractère personnel ?",
+      "relevant_ids": [
+        "4"
+      ],
+      "retrieved_ids": [
+        "4",
+        "194",
+        "196",
+        "114",
+        "397",
+        "892",
+        "205",
+        "389",
+        "182",
+        "14"
+      ],
+      "metrics": {
+        "precision@5": 0.2,
+        "recall@5": 1.0,
+        "mrr@5": 1.0,
+        "precision@10": 0.1,
+        "recall@10": 1.0,
+        "mrr@10": 1.0
+      }
+    },
+    {
+      "query_id": "Q036",
+      "question": "ما هو التعريف القانوني للبيانات الشخصية وفقاً للمادة 4؟",
+      "relevant_ids": [
+        "4"
+      ],
+      "retrieved_ids": [
+        "194",
+        "4",
+        "389",
+        "196",
+        "195",
+        "390",
+        "197",
+        "892",
+        "114",
+        "107"
+      ],
+      "metrics": {
+        "precision@5": 0.2,
+        "recall@5": 1.0,
+        "mrr@5": 0.5,
+        "precision@10": 0.1,
+        "recall@10": 1.0,
+        "mrr@10": 0.5
+      }
+    },
+    {
+      "query_id": "Q037",
+      "question": "ما هو تعريف «الموافقة» حسب النص الفرنسي للائحة؟",
+      "relevant_ids": [
+        "195"
+      ],
+      "retrieved_ids": [
+        "1119",
+        "126",
+        "852",
+        "390",
+        "954",
+        "957",
+        "717",
+        "739",
+        "286",
+        "1282"
+      ],
+      "metrics": {
+        "precision@5": 0.0,
+        "recall@5": 0.0,
+        "mrr@5": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "mrr@10": 0.0
+      }
+    },
+    {
+      "query_id": "Q038",
+      "question": "What is the GDPR definition of “processing” of personal data?",
+      "relevant_ids": [
+        "389"
+      ],
+      "retrieved_ids": [
+        "389",
+        "6",
+        "392",
+        "336",
+        "342",
+        "390",
+        "1155",
+        "1154",
+        "194",
+        "114"
+      ],
+      "metrics": {
+        "precision@5": 0.2,
+        "recall@5": 1.0,
+        "mrr@5": 1.0,
+        "precision@10": 0.1,
+        "recall@10": 1.0,
+        "mrr@10": 1.0
+      }
+    },
+    {
+      "query_id": "Q039",
+      "question": "ما هو تعريف “المعالجة” وفقاً للائحة العامة لحماية البيانات؟",
+      "relevant_ids": [
+        "389"
+      ],
+      "retrieved_ids": [
+        "6",
+        "195",
+        "389",
+        "243",
+        "428",
+        "392",
+        "420",
+        "398",
+        "348",
+        "393"
+      ],
+      "metrics": {
+        "precision@5": 0.2,
+        "recall@5": 1.0,
+        "mrr@5": 0.3333333333333333,
+        "precision@10": 0.1,
+        "recall@10": 1.0,
+        "mrr@10": 0.3333333333333333
+      }
+    },
+    {
+      "query_id": "Q040",
+      "question": "ما الدور الذي تؤديه لجنة الذكاء الاصطناعي وفقًا للفقرة الثالثة من المادة 4؟",
+      "relevant_ids": [
+        "895"
+      ],
+      "retrieved_ids": [
+        "1515",
+        "1327",
+        "1512",
+        "1330",
+        "1326",
+        "1511",
+        "475",
+        "1425",
+        "1380",
+        "1513"
+      ],
+      "metrics": {
+        "precision@5": 0.0,
+        "recall@5": 0.0,
+        "mrr@5": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "mrr@10": 0.0
+      }
+    },
+    {
+      "query_id": "Q041",
+      "question": "What must providers and deployers of AI systems do to promote AI literacy among their staff and users?",
+      "relevant_ids": [
+        "1416"
+      ],
+      "retrieved_ids": [
+        "1243",
+        "1416",
+        "1160",
+        "1303",
+        "1484",
+        "661",
+        "1191",
+        "1273",
+        "1449",
+        "986"
+      ],
+      "metrics": {
+        "precision@5": 0.2,
+        "recall@5": 1.0,
+        "mrr@5": 0.5,
+        "precision@10": 0.1,
+        "recall@10": 1.0,
+        "mrr@10": 0.5
+      }
+    },
+    {
+      "query_id": "Q042",
+      "question": "ما الأطر التي يجب على المجلس مراعاتها عند إعداد توصياته وفقًا للفقرة الثالثة من المادة 4؟",
+      "relevant_ids": [
+        "1416"
+      ],
+      "retrieved_ids": [
+        "475",
+        "1380",
+        "1576",
+        "1379",
+        "1575",
+        "1329",
+        "1514",
+        "466",
+        "366",
+        "847"
+      ],
+      "metrics": {
+        "precision@5": 0.0,
+        "recall@5": 0.0,
+        "mrr@5": 0.0,
+        "precision@10": 0.0,
+        "recall@10": 0.0,
+        "mrr@10": 0.0
+      }
+    },
+    {
+      "query_id": "Q043",
+      "question": "Quelles obligations les fournisseurs et les déployeurs de systèmes d’IA ont-ils en matière de maîtrise de l’IA selon l’article 4 ?",
+      "relevant_ids": [
+        "661"
+      ],
+      "retrieved_ids": [
+        "895",
+        "661",
+        "986",
+        "704",
+        "743",
+        "940",
+        "703",
+        "941",
+        "1043",
+        "689"
+      ],
+      "metrics": {
+        "precision@5": 0.2,
+        "recall@5": 1.0,
+        "mrr@5": 0.5,
+        "precision@10": 0.1,
+        "recall@10": 1.0,
+        "mrr@10": 0.5
+      }
+    },
+    {
+      "query_id": "Q044",
+      "question": "ما هي التدابير التي يجب على مزودي ومستخدمي أنظمة الذكاء الاصطناعي اتخاذها لضمان مستوى كافٍ من التحكم في الذكاء الاصطناعي وفقًا للمادة 4؟",
+      "relevant_ids": [
+        "661"
+      ],
+      "retrieved_ids": [
+        "661",
+        "1243",
+        "1260",
+        "1435",
+        "1262",
+        "1437",
+        "895",
+        "1416",
+        "1449",
+        "1273"
+      ],
+      "metrics": {
+        "precision@5": 0.2,
+        "recall@5": 1.0,
+        "mrr@5": 1.0,
+        "precision@10": 0.1,
+        "recall@10": 1.0,
+        "mrr@10": 1.0
+      }
+    },
+    {
+      "query_id": "Q045",
+      "question": "What must providers and deployers of AI systems ensure regarding AI literacy?",
+      "relevant_ids": [
+        "1243"
+      ],
+      "retrieved_ids": [
+        "1243",
+        "1416",
+        "1160",
+        "1303",
+        "1484",
+        "1437",
+        "1262",
+        "1191",
+        "1241",
+        "661"
+      ],
+      "metrics": {
+        "precision@5": 0.2,
+        "recall@5": 1.0,
+        "mrr@5": 1.0,
+        "precision@10": 0.1,
+        "recall@10": 1.0,
+        "mrr@10": 1.0
+      }
+    },
+    {
+      "query_id": "Q046",
+      "question": "ما هو المطلوب من مزودي ومشغلي أنظمة الذكاء الاصطناعي لضمان مستوى كافٍ من معرفة الذكاء الاصطناعي؟",
+      "relevant_ids": [
+        "1243"
+      ],
+      "retrieved_ids": [
+        "1243",
+        "661",
+        "1196",
+        "1160",
+        "1437",
+        "1262",
+        "1416",
+        "1484",
+        "1267",
+        "1443"
+      ],
+      "metrics": {
+        "precision@5": 0.2,
+        "recall@5": 1.0,
+        "mrr@5": 1.0,
+        "precision@10": 0.1,
+        "recall@10": 1.0,
+        "mrr@10": 1.0
+      }
+    },
+    {
+      "query_id": "Q047",
+      "question": "Quelle est la définition de la personne physique réputée identifiable selon l'article 5 ?",
+      "relevant_ids": [
+        "5"
+      ],
+      "retrieved_ids": [
+        "5",
+        "194",
+        "389",
+        "1245",
+        "1413",
+        "1157",
+        "890",
+        "1168",
+        "353",
+        "655"
+      ],
+      "metrics": {
+        "precision@5": 0.2,
+        "recall@5": 1.0,
+        "mrr@5": 1.0,
+        "precision@10": 0.1,
+        "recall@10": 1.0,
+        "mrr@10": 1.0
+      }
+    },
+    {
+      "query_id": "Q048",
+      "question": "ما هو تعريف الشخص الطبيعي الذي يُعتبر قابلاً للتحديد وفقًا للمادة 5؟",
+      "relevant_ids": [
+        "5"
+      ],
+      "retrieved_ids": [
+        "5",
+        "194",
+        "389",
+        "1245",
+        "1413",
+        "1157",
+        "1156",
+        "344",
+        "390",
+        "195"
+      ],
+      "metrics": {
+        "precision@5": 0.2,
+        "recall@5": 1.0,
+        "mrr@5": 1.0,
+        "precision@10": 0.1,
+        "recall@10": 1.0,
+        "mrr@10": 1.0
+      }
+    },
+    {
+      "query_id": "Q049",
+      "question": "Selon l'article 5 du RGPD, quelles sont les exigences de sécurité que le responsable du traitement doit garantir pour les données à caractère personnel ?",
+      "relevant_ids": [
+        "199"
+      ],
+      "retrieved_ids": [
+        "199",
+        "148",
+        "146",
+        "229",
+        "151",
+        "111",
+        "392",
+        "131",
+        "8",
+        "361"
+      ],
+      "metrics": {
+        "precision@5": 0.2,
+        "recall@5": 1.0,
+        "mrr@5": 1.0,
+        "precision@10": 0.1,
+        "recall@10": 1.0,
+        "mrr@10": 1.0
+      }
+    },
+    {
+      "query_id": "Q050",
+      "question": "ما هي الفئات التي يهدف هذا القانون إلى دعمها وفقاً للمادة الأولى؟",
+      "relevant_ids": [
+        "881"
+      ],
+      "retrieved_ids": [
+        "1407",
+        "1234",
+        "881",
+        "648",
+        "645",
+        "386",
+        "398",
+        "279",
+        "1153",
+        "434"
+      ],
+      "metrics": {
+        "precision@5": 0.2,
+        "recall@5": 1.0,
+        "mrr@5": 0.3333333333333333,
+        "precision@10": 0.1,
+        "recall@10": 1.0,
+        "mrr@10": 0.3333333333333333
+      }
+    },
+    {
+      "query_id": "Q051",
+      "question": "ما هي الحالات التي لا ينطبق فيها التنظيم على أنظمة الذكاء الاصطناعي وفقًا للفقرة 4؟",
+      "relevant_ids": [
+        "883",
+        "884",
+        "885"
+      ],
+      "retrieved_ids": [
+        "1408",
+        "650",
+        "1235",
+        "1409",
+        "883",
+        "1236",
+        "1172",
+        "651",
+        "1177",
+        "1161"
+      ],
+      "metrics": {
+        "precision@5": 0.2,
+        "recall@5": 0.3333333333333333,
+        "mrr@5": 0.2,
+        "precision@10": 0.1,
+        "recall@10": 0.3333333333333333,
+        "mrr@10": 0.2
+      }
+    },
+    {
+      "query_id": "Q052",
+      "question": "According to Article 2(1)(a), which entities are covered by this Regulation?",
+      "relevant_ids": [
+        "1408"
+      ],
+      "retrieved_ids": [
+        "1408",
+        "1235",
+        "387",
+        "1236",
+        "1409",
+        "649",
+        "650",
+        "882",
+        "884",
+        "1578"
+      ],
+      "metrics": {
+        "precision@5": 0.2,
+        "recall@5": 1.0,
+        "mrr@5": 1.0,
+        "precision@10": 0.1,
+        "recall@10": 1.0,
+        "mrr@10": 1.0
+      }
+    },
+    {
+      "query_id": "Q053",
+      "question": "À quel champ d'application territorial le présent règlement s'applique‑t-il concernant les établissements d'un responsable du traitement ou d'un sous‑traitant situés sur le territoire de l'Union ?",
+      "relevant_ids": [
+        "193"
+      ],
+      "retrieved_ids": [
+        "193",
+        "118",
+        "192",
+        "123",
+        "388",
+        "149",
+        "117",
+        "649",
+        "882",
+        "231"
+      ],
+      "metrics": {
+        "precision@5": 0.2,
+        "recall@5": 1.0,
+        "mrr@5": 1.0,
+        "precision@10": 0.1,
+        "recall@10": 1.0,
+        "mrr@10": 1.0
+      }
+    },
+    {
+      "query_id": "Q054",
+      "question": "متى ينطبق هذا اللائحة على معالِج بيانات غير مقيم في الاتحاد الأوروبي يقوم بمعالجة بيانات شخصية لأشخاص موجودين في الاتحاد الأوروبي فيما يتعلق بعرض سلع أو خدمات؟",
+      "relevant_ids": [
+        "193"
+      ],
+      "retrieved_ids": [
+        "114",
+        "342",
+        "118",
+        "1155",
+        "192",
+        "388",
+        "149",
+        "193",
+        "340",
+        "387"
+      ],
+      "metrics": {
+        "precision@5": 0.0,
+        "recall@5": 0.0,
+        "mrr@5": 0.0,
+        "precision@10": 0.1,
+        "recall@10": 1.0,
+        "mrr@10": 0.125
+      }
+    },
+    {
+      "query_id": "Q055",
+      "question": "ما هو تعريف “المستورد” وفقًا للمادة 3؟",
+      "relevant_ids": [
+        "1410"
+      ],
+      "retrieved_ids": [
+        "1237",
+        "1410",
+        "886",
+        "652",
+        "1415",
+        "655",
+        "653",
+        "659",
+        "887",
+        "1411"
+      ],
+      "metrics": {
+        "precision@5": 0.2,
+        "recall@5": 1.0,
+        "mrr@5": 0.5,
+        "precision@10": 0.1,
+        "recall@10": 1.0,
+        "mrr@10": 0.5
+      }
+    },
+    {
+      "query_id": "Q056",
+      "question": "ما هو المبدأ الذي يحدد أن معالجة البيانات الشخصية يجب أن تكون بطريقة تضمن أمانًا مناسبًا بما في ذلك الحماية من المعالجة غير المصرح بها أو غير القانونية؟",
+      "relevant_ids": [
+        "199"
+      ],
+      "retrieved_ids": [
+        "199",
+        "392",
+        "125",
+        "339",
+        "148",
+        "131",
+        "9",
+        "133",
+        "351",
+        "1154"
+      ],
+      "metrics": {
+        "precision@5": 0.2,
+        "recall@5": 1.0,
+        "mrr@5": 1.0,
+        "precision@10": 0.1,
+        "recall@10": 1.0,
+        "mrr@10": 1.0
+      }
+    }
+  ]
+}
