@@ -1,0 +1,7 @@
+,global,ar,en,fr
+status_completed,0.643,0.967,0.455,0.133
+has_citation,0.714,0.833,0.545,0.6
+citation_precision,0.714,0.833,0.545,0.6
+sentence_citation_rate,0.187,0.21,0.091,0.212
+unsupported_claims,0.018,0.0,0.0,0.067
+article_mismatches,0.0,0.0,0.0,0.0
