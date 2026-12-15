@@ -1,4 +1,4 @@
-# ⚖️ Compliance Copilot (Tunisie ↔ UE)
+﻿# ⚖️ Compliance Copilot (Tunisie ↔ UE)
 
 Assistant RAG agentique multilingue (français, anglais, arabe) pour les questions de protection des
 données et de régulation de l'IA. Il compare la **loi organique tunisienne 2004-63**, le **RGPD** et
@@ -100,7 +100,7 @@ Source : `data/evaluation/retrieval_final_summary.csv`
 | Citations qui renvoient à une source existante | 100 % | 100 % | 100 % | 100 % |
 | Phrases avec citation | 18.7 % | 21.0 % | 9.1 % | 21.2 % |
 | Statut `completed` (validateur d'origine) | 64.3 % | 96.7 % | 45.5 % | 13.3 % |
-| Statut `completed` (validateur strict) | _à compléter_ | | | |
+| Statut `completed` (validateur strict) | 55.4 % | 83.3 % | 36.4 % | 13.3 % |
 
 ### Génération : RAGAS (juge Groq `openai/gpt-oss-120b`)
 
@@ -113,14 +113,14 @@ Source : `data/evaluation/retrieval_final_summary.csv`
 `context_precision` et `factual_correctness` n'ont pas été calculées (quota gratuit Groq de
 100 requêtes par jour) ; la qualité de la recherche est mesurée par Recall@k et MRR.
 
-Rapport complet : [`docs/RAPPORT_TECHNIQUE.md`](docs/RAPPORT_TECHNIQUE.md) ·
-Scénario de démo : [`docs/DEMO.md`](docs/DEMO.md)
 
 ## Configuration
 
 | Variable | Rôle |
 |---|---|
 | `GROQ_API_KEY_1` | clé Groq (évaluation et générateur Groq), dans `.env`, jamais commitée |
+| `COMPLIANCE_GENERATOR` | `ollama` (défaut, local, lent sur CPU) ou `groq` (rapide, modèle `COMPLIANCE_GROQ_MODEL`, défaut `openai/gpt-oss-20b`) |
+| `COMPLIANCE_OLLAMA_MODEL` | modèle Ollama (défaut du générateur : `qwen2.5:7b`) |
 | `COMPLIANCE_USE_RERANKER` | `1` pour activer le reranker bge-reranker-v2-m3 dans l'API et le MCP (défaut `0`) |
 
 ## Structure

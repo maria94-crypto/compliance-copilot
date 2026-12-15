@@ -1,5 +1,6 @@
 metric,global,ar,en,fr,n
 faithfulness,0.836,0.867,0.849,0.764,56
 answer_relevancy,0.642,0.721,0.632,0.491,56
-answer_correctness,0.591,0.664,0.215,0.733,19
+answer_correctness,0.583,0.608,0.504,0.59,56
 context_recall,0.815,0.923,0.667,0.75,27
+reference_coverage,0.723,0.794,0.629,0.653,55
