@@ -64,3 +64,4 @@ qdrant_storage/
 data/embeddings/*.npz
 src/retrieval/search_engine_before_point_id.py
 data/processed/page_124_verification.png
+backup_15dec/

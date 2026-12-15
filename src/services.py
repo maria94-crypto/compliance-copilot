@@ -35,8 +35,13 @@ def get_pipeline(with_generator=True):
                 from src.generation.ollama_generator import OllamaGenerator
                 generator = OllamaGenerator()
 
+            import os
+            from src.retrieval.adaptive_retriever import AdaptiveRetriever
+
+            use_reranker = os.getenv("COMPLIANCE_USE_RERANKER", "0") == "1"
             with quiet_stdout():
-                _pipeline = RAGPipeline(generator=generator)
+                retriever = AdaptiveRetriever(use_reranker=use_reranker)
+                _pipeline = RAGPipeline(retriever=retriever, generator=generator)
     return _pipeline
 
 

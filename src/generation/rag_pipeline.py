@@ -2,6 +2,7 @@
 from src.retrieval.adaptive_retriever import AdaptiveRetriever
 from src.generation.context_builder import ContextBuilder
 from src.generation.citation_validator import CitationValidator
+from src.generation.strict_citation_validator import StrictCitationValidator
 from src.generation.response_formatter import ResponseFormatter
 from src.utils.language_detector import detect_language
 
@@ -19,7 +20,8 @@ class RAGPipeline:
         self.retriever = retriever or AdaptiveRetriever()
         self.context_builder = context_builder or ContextBuilder()
         self.generator = generator
-        self.citation_validator = citation_validator or CitationValidator()
+        # Par défaut : validation stricte (au moins une citation [Sx], identifiants existants).
+        self.citation_validator = citation_validator or StrictCitationValidator(CitationValidator())
         self.response_formatter = response_formatter or ResponseFormatter()
         self.top_k = top_k
 

@@ -108,6 +108,87 @@ run_ragas_by_metric()
 # pour estimer combien de jours il faut pour finir.
 
 
+# %% [CELLULE B2] (optionnel) Changer de juge pour UNE métrique entière
+# Le juge est enregistré dans chaque score ("judge"). Ne jamais changer de juge
+# au milieu d'une métrique : une métrique = un seul juge sur les 56 questions.
+# Important : RAGAS mémorise le juge dans chaque métrique (m.llm) au premier
+# appel ; set_judge le remplace donc aussi dans chaque métrique.
+def set_judge(model):
+    global ragas_judge, JUDGE_MODEL
+    JUDGE_MODEL = model
+    if "gpt-oss" in model:
+        extra = {"reasoning_effort": "low"}
+    elif "qwen3" in model:
+        extra = {"reasoning_format": "hidden"}   # masque le <think>, sinon RAGAS ne lit pas le JSON
+    else:
+        extra = {}
+    llm = ChatGroq(model=model, api_key=os.getenv("GROQ_API_KEY_1"), temperature=0,
+                   max_tokens=2048, timeout=180, n=1, **extra)
+    ragas_judge = LangchainLLMWrapper(langchain_llm=llm, bypass_n=True)
+    for m in metrics:
+        if hasattr(m, "llm"):
+            m.llm = ragas_judge
+    print("Juge actif :", JUDGE_MODEL)
+
+# Exemples (une seule ligne à la fois) :
+# set_judge("openai/gpt-oss-120b"); run_ragas_by_metric(only_metrics=["faithfulness", "context_recall"])
+# set_judge("<modele_disponible>"); run_ragas_by_metric(only_metrics=["answer_relevancy"])
+
+
+# %% [CELLULE B3] Couverture de la référence (remplace factual_correctness)
+# RAGAS FactualCorrectness calcule les vrais positifs à partir des affirmations de la
+# RÉPONSE vérifiées contre la référence, même en mode "recall". Avec nos références
+# courtes, un détail juste mais absent (« article 1 », « Constitution ») donne TP = 0,
+# donc un score de 0 (Q001 : 0 en f1 ET en recall, alors que la réponse est exacte).
+# Ici : part des affirmations de la RÉFÉRENCE confirmées par la réponse (2 appels/question).
+import numpy as np
+from ragas.async_utils import run as ragas_run
+from ragas.metrics import FactualCorrectness
+
+fc_base = FactualCorrectness()
+fc_base.llm = ragas_judge
+
+
+class RefCoverage:
+    name = "reference_coverage"
+
+
+metric_by_name["reference_coverage"] = RefCoverage()
+if "reference_coverage" not in METRIC_ORDER:
+    METRIC_ORDER.append("reference_coverage")
+
+if "_score_one_ragas" not in globals():
+    _score_one_ragas = score_one
+
+
+def score_one(record, metric):
+    if isinstance(metric, RefCoverage):
+        async def _cov():
+            claims = await fc_base.decompose_claims(record["ground_truth"], None)
+            if not claims:
+                return None
+            verdicts = await fc_base.verify_claims(record["answer"], claims, None)
+            return float(np.mean(verdicts))
+        return ragas_run(_cov())
+    return _score_one_ragas(record, metric)
+
+
+print("reference_coverage prête | juge :", JUDGE_MODEL)
+
+# %% [CELLULE B4] answer_correctness (demandée par l'enseignant), à exécuter AVANT set_judge
+# RAGAS AnswerCorrectness = 0.75 × F1 factuel (affirmations TP/FP/FN contre la référence)
+#                         + 0.25 × similarité sémantique (embeddings BGE-M3).
+# ~3 appels LLM par question (2 extractions d'affirmations + 1 classification) → ~168 au total.
+from ragas.metrics import AnswerCorrectness
+
+if "answer_correctness" not in metric_by_name:
+    ac = AnswerCorrectness(embeddings=bge_adapter)
+    metrics.append(ac)                      # set_judge mettra son juge à jour
+    metric_by_name["answer_correctness"] = ac
+if "answer_correctness" not in METRIC_ORDER:
+    METRIC_ORDER.insert(2, "answer_correctness")
+print("answer_correctness prête | poids :", metric_by_name["answer_correctness"].weights)
+
 # %% [CELLULE C] État d'avancement + agrégation (aucun appel LLM)
 import pandas as pd
 
@@ -118,8 +199,9 @@ else:
     dup = df.duplicated(["query_id", "metric"]).sum()
     print("Doublons question×métrique :", dup)
     print("\nAvancement par métrique (scores valides / erreurs) :")
-    print(df.groupby("metric").agg(valides=("score", "count"),
-                                   erreurs=("error", lambda s: s.notna().sum()) if "error" in df else ("score", "size"))
+    err = df["error"].notna() if "error" in df.columns else pd.Series(False, index=df.index)
+    print(df.assign(err=err).groupby("metric")
+            .agg(valides=("score", "count"), erreurs=("err", "sum"))
             .reindex(METRIC_ORDER))
 
     wide = df.pivot_table(index=["query_id", "language"], columns="metric",

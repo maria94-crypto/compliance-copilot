@@ -49,7 +49,7 @@ python -m venv venv
 venv\Scripts\activate
 pip install -r requirements.txt
 docker run -d --name compliance-qdrant -p 6333:6333 qdrant/qdrant
-ollama pull qwen2.5:3b
+ollama pull qwen2.5:7b
 ```
 
 Créer un fichier `.env` (jamais commité) contenant `GROQ_API_KEY_1=...` si vous utilisez Groq.
@@ -75,17 +75,53 @@ python -m pytest -q                        # Tests
 
 ## Résultats
 
-### Recherche (56 questions, 71 chunks pertinents)
+### Recherche (56 questions : 30 ar, 15 fr, 11 en ; 71 chunks pertinents)
 
-| Méthode | Recall@5 | MRR@5 | Recall@10 | MRR@10 |
+Source : `data/evaluation/retrieval_final_summary.csv`
+(`python -m scripts.benchmark.evaluate_baseline_vs_improved`).
+
+| Stratégie | Recall@5 | MRR@5 | Recall@10 | MRR@10 | R@5 ar | R@5 en | R@5 fr |
+|---|---|---|---|---|---|---|---|
+| Dense BGE-M3 (baseline) | 0.807 | 0.664 | 0.908 | 0.672 | 0.672 | 1.000 | 0.933 |
+| Adaptatif v1 (« article N » → BM25) | 0.646 | 0.500 | 0.783 | 0.514 | 0.672 | 0.636 | 0.600 |
+| **Adaptatif v2 (« article N » → dense)** | 0.807 | 0.661 | 0.908 | 0.669 | 0.672 | 1.000 | 0.933 |
+| Hybride RRF (dense + BM25) | 0.759 | 0.524 | 0.878 | 0.542 | 0.617 | 1.000 | 0.867 |
+| BM25 | 0.250 | 0.170 | 0.286 | 0.175 | 0.000 | 0.455 | 0.600 |
+| **Dense + reranker bge-reranker-v2-m3 (version améliorée)** | 0.881 | 0.724 | 0.917 | 0.726 | 0.778 | 1.000 | 1.000 |
+| Hybride + reranker | 0.890 | 0.706 | 0.908 | 0.709 | 0.794 | 1.000 | 1.000 |
+
+![Retrieval](docs/figures/fig1_retrieval_strategies.png)
+
+### Exactitude des citations (56 réponses sauvegardées, sans appel LLM)
+
+| Métrique | Global | ar | en | fr |
 |---|---|---|---|---|
-| Dense seul (baseline) | _à compléter_ | | | |
-| Adaptatif BM25/dense/hybride | 0.7432 | 0.6158 | 0.8533 | 0.6303 |
+| Réponses avec au moins une citation `[Sx]` | 71.4 % | 83.3 % | 54.5 % | 60.0 % |
+| Citations qui renvoient à une source existante | 100 % | 100 % | 100 % | 100 % |
+| Phrases avec citation | 18.7 % | 21.0 % | 9.1 % | 21.2 % |
+| Statut `completed` (validateur d'origine) | 64.3 % | 96.7 % | 45.5 % | 13.3 % |
+| Statut `completed` (validateur strict) | _à compléter_ | | | |
 
-### Génération : RAGAS (juge `openai/gpt-oss-120b`) et citations
+### Génération : RAGAS (juge Groq `openai/gpt-oss-120b`)
 
-_Tableaux à compléter à partir de `data/evaluation/ragas_summary.csv` et `citation_summary.csv`
-(global et par langue)._
+| Métrique | n | Global | ar | en | fr |
+|---|---|---|---|---|---|
+| Fidélité (faithfulness) | 50/56 | 0.834 | 0.863 | 0.846 | 0.771 |
+| answer_relevancy | _à compléter_ | | | | |
+| context_recall | _à compléter_ | | | | |
+
+`context_precision` et `factual_correctness` n'ont pas été calculées (quota gratuit Groq de
+100 requêtes par jour) ; la qualité de la recherche est mesurée par Recall@k et MRR.
+
+Rapport complet : [`docs/RAPPORT_TECHNIQUE.md`](docs/RAPPORT_TECHNIQUE.md) ·
+Scénario de démo : [`docs/DEMO.md`](docs/DEMO.md)
+
+## Configuration
+
+| Variable | Rôle |
+|---|---|
+| `GROQ_API_KEY_1` | clé Groq (évaluation et générateur Groq), dans `.env`, jamais commitée |
+| `COMPLIANCE_USE_RERANKER` | `1` pour activer le reranker bge-reranker-v2-m3 dans l'API et le MCP (défaut `0`) |
 
 ## Structure
 
@@ -108,3 +144,7 @@ tests/            tests unitaires (avec composants factices, sans Qdrant ni LLM)
 - Pas de texte juridique arabe dans le corpus, donc les métriques des questions arabes sont à interpréter avec prudence.
 - La génération locale sur CPU est lente (Qwen 7B peut dépasser le délai).
 - Un score de fidélité élevé ne garantit pas l'exactitude juridique.
+- Le reranker coûte environ 1 minute par requête sur CPU (20 passages) : il est désactivé par défaut (`COMPLIANCE_USE_RERANKER=0`) et activable sur une machine avec GPU.
+- Q002, Q037 et Q042 (arabe) ne sont retrouvées par aucune stratégie, même avec le reranker.
+- La règle v2 de l'adaptatif a été choisie après le benchmark (risque de sur-ajustement, justifié
+  par l'ambiguïté des numéros d'article entre documents).
