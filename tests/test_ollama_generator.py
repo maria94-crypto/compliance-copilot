@@ -39,7 +39,7 @@ class TestOllamaGenerator(unittest.TestCase):
         self.assertIn("/api/generate", call_args.args[0])
 
         payload = call_args.kwargs["json"]
-        self.assertEqual(payload["model"], "qwen2.5:3b")
+        self.assertEqual(payload["model"], "qwen2.5:7b")
         self.assertFalse(payload["stream"])
         self.assertIn(self.question, payload["prompt"])
         self.assertIn("[S1]", payload["prompt"])
