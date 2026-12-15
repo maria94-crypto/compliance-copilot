@@ -53,3 +53,14 @@ data/processed/loi_2004_63_ocr_fixed.txt
 qdrant_storage/
 # Temporary project audit
 project_structure.txt
+# Ajouts
+venv/
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+qdrant_storage/
+data/embeddings/*.npz
+src/retrieval/search_engine_before_point_id.py
+data/processed/page_124_verification.png
