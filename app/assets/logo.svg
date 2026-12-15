@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Compliance Copilot">
+  <path d="M32 3 L57 11.5 V30 C57 45.5 46 56.5 32 61 C18 56.5 7 45.5 7 30 V11.5 Z" fill="#13294B"/>
+  <path d="M32 7.8 L52.6 14.8 V30 C52.6 42.8 43.6 52 32 56.2 C20.4 52 11.4 42.8 11.4 30 V14.8 Z"
+        fill="none" stroke="#C8A24A" stroke-width="1.4"/>
+  <g stroke="#E8D7A2" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="32" y1="18" x2="32" y2="44"/>
+    <line x1="19" y1="23" x2="45" y2="23"/>
+    <line x1="25" y1="45.5" x2="39" y2="45.5"/>
+    <path d="M19 23 L14.5 33.5 M19 23 L23.5 33.5"/>
+    <path d="M45 23 L40.5 33.5 M45 23 L49.5 33.5"/>
+  </g>
+  <path d="M13.2 33.5 H24.8 A5.8 3.6 0 0 1 13.2 33.5 Z" fill="#C8A24A"/>
+  <path d="M39.2 33.5 H50.8 A5.8 3.6 0 0 1 39.2 33.5 Z" fill="#C8A24A"/>
+  <circle cx="32" cy="17" r="2.4" fill="#C8A24A"/>
+</svg>
