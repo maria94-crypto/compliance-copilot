@@ -219,6 +219,7 @@ class QdrantLegalSearchEngine:
             metadata = payload.get("metadata") or {}
 
             results.append({
+                "point_id": str(point.id),
                 "score": float(point.score),
                 "chunk_id": payload["chunk_id"],
                 "document_id": payload["document_id"],
@@ -227,6 +228,112 @@ class QdrantLegalSearchEngine:
             })
 
         return results
+   
+    def multi_law_search(
+        self,
+        question,
+        laws,
+        top_k=5,
+        per_law_k=None,
+        document_ids=None,
+        languages=None,
+        languages_by_law=None,
+        content_types=None,
+        document_status=None,
+        document_status_by_law=None,
+    ):
+        """
+        Recherche équilibrée multi-juridiction.
+
+        Effectue une recherche indépendante par loi, puis fusionne
+        les résultats en garantissant la représentation de chaque juridiction.
+
+        document_status_by_law permet de définir un statut différent
+        pour chaque juridiction.
+        """
+
+        if not laws:
+            return self.search(
+                question,
+                top_k=top_k,
+                document_ids=document_ids,
+                languages=languages,
+                content_types=content_types,
+                document_status=document_status,
+            )
+
+        laws = list(laws)
+
+        if per_law_k is None:
+            per_law_k = max(
+                2,
+                (top_k + len(laws) - 1) // len(laws)
+            )
+
+        # 1. Recherche indépendante par juridiction
+        per_law_results = {}
+
+        for law in laws:
+            try:
+                status_for_law = (
+                    document_status_by_law.get(law, document_status)
+                    if document_status_by_law
+                    else document_status
+                )
+                languages_for_law = (
+                   languages_by_law.get(law, languages)
+                   if languages_by_law
+                   else languages
+         )
+
+                results = self.search(
+                    question,
+                    top_k=per_law_k,
+                    document_ids=document_ids,
+                    languages=languages_for_law,
+                    laws=[law],
+                    content_types=content_types,
+                    document_status=status_for_law,
+                )
+
+            except Exception as exc:  # noqa: BLE001
+                print(
+                    f"[multi_law_search] Échec recherche "
+                    f"pour law={law!r}: {exc}"
+                )
+                results = []
+
+            for r in results:
+                r["_retrieved_for_law"] = law
+
+            per_law_results[law] = results
+
+        # 2. Fusion équilibrée (round-robin par rang)
+        merged = []
+        seen_chunk_ids = set()
+
+        max_len = max(
+            (len(v) for v in per_law_results.values()),
+            default=0
+        )
+
+        for rank in range(max_len):
+            for law in laws:
+                results = per_law_results.get(law, [])
+
+                if rank < len(results):
+                    r = results[rank]
+
+                    if r["chunk_id"] not in seen_chunk_ids:
+                        seen_chunk_ids.add(r["chunk_id"])
+                        merged.append(r)
+
+                    if len(merged) >= top_k:
+                        return merged[:top_k]
+
+        return merged[:top_k]
+
+    
 
     # --------------------------------------------------------
     # FERMETURE DE LA CONNEXION

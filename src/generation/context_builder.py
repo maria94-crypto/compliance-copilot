@@ -1,3 +1,4 @@
+
 import hashlib
 
 try:
@@ -9,16 +10,16 @@ except ImportError:
 
 class ContextBuilder:
     """
-    Construit un contexte juridique ? partir des r?sultats du retriever.
-    Pr?serve les r?f?rences n?cessaires aux citations des sources.
+    Construit un contexte juridique à partir des résultats du retriever.
+    Préserve les métadonnées nécessaires aux citations et comparaisons.
     """
 
-    def __init__(self, max_tokens=3000, max_chunks=8):
+    def __init__(self, max_tokens=6000, max_chunks=12):
         if max_tokens <= 0:
-            raise ValueError("max_tokens doit ?tre positif.")
+            raise ValueError("max_tokens doit être positif.")
 
         if max_chunks <= 0:
-            raise ValueError("max_chunks doit ?tre positif.")
+            raise ValueError("max_chunks doit être positif.")
 
         self.max_tokens = max_tokens
         self.max_chunks = max_chunks
@@ -29,13 +30,35 @@ class ContextBuilder:
 
         return len(text.split())
 
-    def _get_document_id(self, result):
-        return result.get("document_id") or result.get(
-            "metadata", {}
-        ).get("document_id", "unknown")
+    def _get_metadata(self, result):
+        metadata = result.get("metadata", {})
+        return metadata if isinstance(metadata, dict) else {}
 
-    def _get_article_number(self, metadata):
-        return metadata.get("article_number")
+    def _get_document_id(self, result):
+        metadata = self._get_metadata(result)
+
+        return (
+            result.get("document_id")
+            or metadata.get("document_id")
+            or "unknown"
+        )
+
+    def _get_law(self, result):
+        metadata = self._get_metadata(result)
+
+        return (
+            result.get("law")
+            or metadata.get("law")
+            or result.get("_retrieved_for_law")
+        )
+
+    def _get_article_number(self, result):
+        metadata = self._get_metadata(result)
+
+        return (
+            result.get("article_number")
+            or metadata.get("article_number")
+        )
 
     def _get_pages(self, metadata):
         start = metadata.get(
@@ -60,8 +83,7 @@ class ContextBuilder:
             return chunk_id
 
         document_id = self._get_document_id(result)
-        metadata = result.get("metadata", {})
-        article = self._get_article_number(metadata)
+        article = self._get_article_number(result)
         text = result.get("text", "")
 
         fingerprint = hashlib.sha256(
@@ -83,7 +105,7 @@ class ContextBuilder:
         """
 
         if not isinstance(results, list):
-            raise TypeError("results doit ?tre une liste.")
+            raise TypeError("results doit être une liste.")
 
         selected = []
         seen = set()
@@ -115,11 +137,32 @@ class ContextBuilder:
                 skipped += 1
                 continue
 
-            metadata = result.get("metadata", {})
+            metadata = self._get_metadata(result)
+
             document_id = self._get_document_id(result)
-            article_number = self._get_article_number(metadata)
-            title = metadata.get("title")
-            content_type = metadata.get("content_type", "unknown")
+            law = self._get_law(result)
+            article_number = self._get_article_number(result)
+
+            title = (
+                metadata.get("article_title")
+                or metadata.get("title")
+            )
+
+            content_type = metadata.get(
+                "content_type",
+                result.get("content_type", "unknown")
+            )
+
+            language = (
+                metadata.get("language")
+                or result.get("language")
+            )
+
+            document_status = (
+                metadata.get("document_status")
+                or result.get("document_status")
+            )
+
             pages = self._get_pages(metadata)
             text = result["text"].strip()
 
@@ -128,8 +171,18 @@ class ContextBuilder:
             lines = [
                 f"[{source_id}]",
                 f"Document: {document_id}",
-                f"Type: {content_type}"
             ]
+
+            if law:
+                lines.append(f"Juridiction: {law}")
+
+            if language:
+                lines.append(f"Langue: {language}")
+
+            if document_status:
+                lines.append(f"Statut du document: {document_status}")
+
+            lines.append(f"Type: {content_type}")
 
             if article_number is not None:
                 lines.append(f"Article: {article_number}")
@@ -140,7 +193,10 @@ class ContextBuilder:
             if pages:
                 lines.append(f"Pages: {pages}")
 
-            lines.extend(["Texte juridique:", text])
+            lines.extend([
+                "Texte juridique:",
+                text
+            ])
 
             block = "\n".join(lines)
             block_tokens = self._count_tokens(block)
@@ -155,6 +211,12 @@ class ContextBuilder:
             sources.append({
                 "source_id": source_id,
                 "document_id": document_id,
+                "law": law,
+                "retrieved_for_law": result.get(
+                    "_retrieved_for_law"
+                ),
+                "language": language,
+                "document_status": document_status,
                 "article_number": article_number,
                 "title": title,
                 "content_type": content_type,

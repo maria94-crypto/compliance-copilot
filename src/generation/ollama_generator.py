@@ -9,9 +9,9 @@ class OllamaGenerator:
 
     def __init__(
         self,
-        model="qwen2.5:3b",
+        model="qwen2.5:7b",
         base_url="http://localhost:11434",
-        timeout=180,
+        timeout=600,
         temperature=0.1,
         num_predict=600
     ):

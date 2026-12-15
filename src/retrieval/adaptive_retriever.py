@@ -154,3 +154,30 @@ class AdaptiveRetriever:
             final_results.append(item)
 
         return final_results
+    def multi_law_search(
+        self,
+        question,
+        laws,
+        top_k=5,
+        per_law_k=None,
+        document_ids=None,
+        languages=None,
+        languages_by_law=None,
+        content_types=None,
+        document_status=None,
+        document_status_by_law=None,
+    ):
+        from src.retrieval.law_filters import normalize_laws
+        laws = normalize_laws(laws)
+        return self.engine.dense_engine.multi_law_search(
+            question=question,
+            laws=laws,
+            top_k=top_k,
+            per_law_k=per_law_k,
+            document_ids=document_ids,
+            languages=languages,
+            languages_by_law=languages_by_law,
+            content_types=content_types,
+            document_status=document_status,
+            document_status_by_law=document_status_by_law,
+        )

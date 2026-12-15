@@ -315,4 +315,31 @@ class HybridSearchEngine:
 
         # 6. Sélection des meilleurs résultats
         return final_results[:top_k]
+    def multi_law_search(
+        self,
+        question,
+        laws,
+        top_k=5,
+        per_law_k=None,
+        document_ids=None,
+        languages=None,
+        content_types=None,
+        document_status=None,
+    ):
+        """
+        Version multi-juridiction du HybridSearchEngine.
+        Délègue au dense_engine (meilleure méthode selon le benchmark §6.4)
+        pour éviter que la fusion RRF n'aggrave le déséquilibre.
+        """
+        return self.dense_engine.multi_law_search(
+            question=question,
+            laws=laws,
+            top_k=top_k,
+            per_law_k=per_law_k,
+            document_ids=document_ids,
+            languages=languages,
+            content_types=content_types,
+            document_status=document_status,
+        )
+    
 

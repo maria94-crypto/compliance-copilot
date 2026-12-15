@@ -3,6 +3,8 @@ from collections import Counter
 import re
 import unicodedata
 
+from sqlalchemy import text
+
 
 class CitationValidator:
     """
@@ -50,10 +52,15 @@ class CitationValidator:
         return value
 
     def _split_sentences(self, text):
-        return [
+            # Les espaces Unicode sont normalisés pour gérer les citations
+        # séparées du texte par des espaces insécables.
+           text = re.sub(r"\s+", " ", text).strip()
+
+        # Une citation [S1] après un point reste attachée à sa phrase.
+           return [
             sentence.strip()
             for sentence in re.split(
-                r"(?<=[.!?])\s+|\n+",
+                r"(?<=[.!?])\s+(?!\[S\d+\])",
                 text
             )
             if sentence.strip()
