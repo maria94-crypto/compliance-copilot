@@ -65,9 +65,3 @@ data/embeddings/*.npz
 src/retrieval/search_engine_before_point_id.py
 data/processed/page_124_verification.png
 backup_15dec/
-
-docs/CHECKLIST.md
-docs/DEMO.md
-docs/GUIDE_FIN_DE_PROJET.md
-docs/PROJECT_STATUS.md
-docs/RAPPORT_TECHNIQUE.md
